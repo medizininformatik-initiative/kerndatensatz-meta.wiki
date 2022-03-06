@@ -34,6 +34,8 @@ Die nachfolgenden Schritte sollten eingehalten werden um ein neues Release des K
 
 [] Nach dem Veröffentlichen des Alpha Packages ist im Tab "Files" im entsprechenden Package sicherzustellen, dass alle Conformance Ressourcen die gleiche Versionsnummer enthalten.
 
+[] Es muss überprüft werden, dass im CapabilityStatement des Moduls die versionierten Canonicals entsprechend des neuen Releases angepasst wurden.
+
 [] Anschließend ist das finale Package auf Simplifier zu veröffentlichen. Entsprechende Release Notes sind zugeben.
 
 ## Veröffentlichung des Moduls TMF
