@@ -1,0 +1,1 @@
+&copy; [Medizininformatik-Initiative](https://www.medizininformatik-initiative.de/de/impressum) 2023
