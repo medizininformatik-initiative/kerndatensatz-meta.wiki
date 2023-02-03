@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | | | | |
 | **Modul Person** | | | |
-| Version 1.0.16 | [Aktuelle Version](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Person/IGMIIKDSModulPerson.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/1.0.16) | de.basisprofil.r4 0.9.13 |
+| Version 1.0.16 | [Aktuelle Version (Simplifier.net)](https://simplifier.net/guide/modulperson-leitfaden-version1.0?version=current) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/1.0.16) | de.basisprofil.r4 0.9.13 |
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulperson) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/2.0.0-ballot2) | de.basisprofil.r4 1.4.0 |
 | | | | |
 | **Modul Diagnose** | | |
