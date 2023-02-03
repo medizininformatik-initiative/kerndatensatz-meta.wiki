@@ -18,7 +18,7 @@
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulprozeduren) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.prozedur/2.0.0-alpha5) | de.basisprofil.r4 1.3.2 |
 | | | | |
 | **Modul Fall** | | |
-| Version 1.0.1 | [Aktuelle Version (IG 1.0.0)](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Fall/IGMIIKDSModulFall.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.fall/1.0.1) |  |
+| Version 1.0.1 | [Aktuelle Version (IG v1.0.0)](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Fall/IGMIIKDSModulFall.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.fall/1.0.1) |  |
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulfall) | | | 
 | | | | |
 | **Modul Laborbefund** | | |
@@ -40,7 +40,7 @@
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modul-intensivmedizin) | | |
 | | | | |
 | **Modul Biobank** | | | |
-| Version 1.0.3 | [Aktuelle Version](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Biobank/IGMIIKDSModulBiobank.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.biobank/1.0.3) | |
+| Version 1.0.3 | [Aktuelle Version (IG v1.0)](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Biobank/IGMIIKDSModulBiobank.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.biobank/1.0.3) | |
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulbiobank) | | |
 | | | | |
 | **Modul Consent** | | | |
