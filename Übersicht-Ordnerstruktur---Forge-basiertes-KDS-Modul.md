@@ -2,6 +2,8 @@
 - implementation-guides
 - logical-models
 - qc
+- capabilitystatement
+- datentyp-profile
 - ressourcen-profile
 - suchparameter
 - terminologie
