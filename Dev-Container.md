@@ -8,7 +8,7 @@ Es können die bereitgestellten Docker Images verwendet werden
 ghcr.io/cybernop/vscode-ig-publisher:sushi-<version>-<alpine|ubuntu>
 ```
 
-Durch `<version>` kann entschieden werden welche sushi Version verwendet werden soll, z.B. 2.9.0 oder 3.0.0-beta.2. Des Weiteren gibt es die Möglichkeit zwischen der `alpine` und `ubuntu` Variante zu wählen, wobei das `alpine` Image meistens kleiner ist.
+Durch `<version>` kann entschieden werden welche sushi Version verwendet werden soll, z.B. `2.9.0` oder `3.0.0-beta.2`. Des Weiteren gibt es die Möglichkeit zwischen der `alpine` und `ubuntu` Variante zu wählen, wobei das `alpine` Image meistens kleiner ist.
 
 Innerhalb eines Projekts kann ein Image beispielsweise wie folgt genutzt werden, indem ein Order `.devcontainer` angelegt wird und die Dateien `devcontainer.json` und optional die Datei `Dockerfile` angelegt wird.
 
