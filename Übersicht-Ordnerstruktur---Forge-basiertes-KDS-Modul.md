@@ -1,0 +1,15 @@
+- beispiele
+- implementation-guides
+- logical-models
+- qc
+- ressourcen-profile
+- suchparameter
+- terminologie
+  - CodeSystem
+  - ValueSet
+  - NamingSystem
+  - ConceptMap
+- extensions
+- README.md
+- package.json
+- project.yaml
