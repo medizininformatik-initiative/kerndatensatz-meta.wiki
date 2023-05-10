@@ -44,7 +44,7 @@
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulbiobank) | | |
 | | | | |
 | **Modul Consent** | | | |
-| Version 1.0.2-MII-KDS-MM2 | Aktuelle Version ([MII-Homepage](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Consent/IGMIIKDSModulConsent.html), [Simplifier.net](https://simplifier.net/guide/medizininformatikinitiative-modulconsent-implementationguide?version=current)) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.consent/1.0.2) | |
+| Version 1.0.3-MII-KDS-MM2 | Aktuelle Version ([MII-Homepage](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Consent/IGMIIKDSModulConsent.html), [Simplifier.net](https://simplifier.net/guide/medizininformatikinitiative-modulconsent-implementationguide?version=current)) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.consent/1.0.3) | |
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulconsent) | | |
 | | | | |
 | **Modul MolGen Befund** | | | |
