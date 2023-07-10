@@ -44,11 +44,12 @@
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulbiobank) | | |
 | | | | |
 | **Modul Consent** | | | |
-| Version 1.0.3-MII-KDS-MM2 | Aktuelle Version ([MII-Homepage](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Consent/IGMIIKDSModulConsent.html), [Simplifier.net](https://simplifier.net/guide/medizininformatikinitiative-modulconsent-implementationguide?version=current)) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.consent/1.0.3) | |
+| Version 1.0.3-MII-KDS-MM2 | Aktuelle Version ([MII-Homepage](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Consent/IGMIIKDSModulConsent.html)) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.consent/1.0.3) | |
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulconsent) | | |
 | | | | |
 | **Modul MolGen Befund** | | | |
-| Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulomics) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/1.0.0) | |
+| Arbeitsversion | [IG Version 1.0.0](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Molekulargenetischer_Befundbericht/IGMIIKDSModulMolekulargenetischerBefundbericht.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/1.0.0) | |
+| Arbeitsversion | [Draft](https://simplifier.net/guide/modul-molgen-ig-1.0-de?version=current) | | |
 | | | | |
 | **Modul Pathologie** | | | |
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulpathologie) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.patho/0.9.0) | |
