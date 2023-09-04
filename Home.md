@@ -28,6 +28,10 @@
 | **Modul Medikation** | | |
 | Version 1.0.11 | [Aktuelle Version (Simplifier.net)](https://simplifier.net/guide/modulmedikation-leitfaden-version1.0?version=current) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/1.0.11) | hl7.fhir.uv.ips 1.0.0 |
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulmedikation) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2.0.0-ballot1) | hl7.fhir.uv.ips 1.0.0 |
+| | | | |
+| **Modul Consent** | | | |
+| Version 1.0.4-MII-KDS-MM2 | Aktuelle Version ([MII-Homepage](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Consent/IGMIIKDSModulConsent.html)) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.consent/1.0.4) | |
+| Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulconsent) | | |
 
 
 ## Erweiterungsmodule
@@ -42,10 +46,6 @@
 | **Modul Biobank** | | | |
 | Version 1.0.3 | [Aktuelle Version (IG v1.0)](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Biobank/IGMIIKDSModulBiobank.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.biobank/1.0.3) | |
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulbiobank) | | |
-| | | | |
-| **Modul Consent** | | | |
-| Version 1.0.3-MII-KDS-MM2 | Aktuelle Version ([MII-Homepage](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Consent/IGMIIKDSModulConsent.html)) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.consent/1.0.3) | |
-| Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulconsent) | | |
 | | | | |
 | **Modul MolGen Befund** | | | |
 | Arbeitsversion | [IG Version 1.0.0](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Molekulargenetischer_Befundbericht/IGMIIKDSModulMolekulargenetischerBefundbericht.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/1.0.0) | |
