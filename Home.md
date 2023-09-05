@@ -52,7 +52,7 @@
 | Arbeitsversion | [Draft](https://simplifier.net/guide/modul-molgen-ig-1.0-de?version=current) | | |
 | | | | |
 | **Modul Pathologie** | | | |
-| Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulpathologie) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.patho/1.0.0) | |
+| Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulpathologie) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.patho/1.0.0) | de.medizininformatikinitiative.kerndatensatz.biobank 1.0.8 <br> de.medizininformatikinitiative.kerndatensatz.diagnose 2.0.0-alpha3 <br> de.gematik.isik-basismodul 2.0.5 <br> hl7.fhir.us.mcode 2.1.0 |
 | | | | |
 | **Modul Strukturdaten** | | | |
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten) | | |
