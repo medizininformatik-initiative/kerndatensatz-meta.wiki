@@ -26,6 +26,7 @@
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modullabor) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/1.0.7-alpha1) | hl7.fhir.uv.ips 1.0.0 |
 | | | | |
 | **Modul Medikation** | | |
+| Version 2.0.0 | [Aktuelle Version (Simplifier.net)](https://simplifier.net/guide/mii-ig-medikation-v2) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2.0.0) | hl7.fhir.uv.ips 1.0.0 <br> de.medizininformatikinitiative.kerndatensatz.meta 1.0.3|
 | Version 1.0.11 | [Aktuelle Version (Simplifier.net)](https://simplifier.net/guide/modulmedikation-leitfaden-version1.0?version=current) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/1.0.11) | hl7.fhir.uv.ips 1.0.0 |
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulmedikation) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2.0.0-ballot1) | hl7.fhir.uv.ips 1.0.0 <br> de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
 | | | | |
