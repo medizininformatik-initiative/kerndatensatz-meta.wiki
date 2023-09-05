@@ -27,7 +27,7 @@
 | | | | |
 | **Modul Medikation** | | |
 | Version 1.0.11 | [Aktuelle Version (Simplifier.net)](https://simplifier.net/guide/modulmedikation-leitfaden-version1.0?version=current) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/1.0.11) | hl7.fhir.uv.ips 1.0.0 |
-| Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulmedikation) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2.0.0-ballot1) | hl7.fhir.uv.ips 1.0.0 |
+| Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulmedikation) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2.0.0-ballot1) | hl7.fhir.uv.ips 1.0.0 <br> de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
 | | | | |
 | **Modul Consent** | | | |
 | Version 1.0.4-MII-KDS-MM2 | Aktuelle Version ([MII-Homepage](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Consent/IGMIIKDSModulConsent.html)) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.consent/1.0.4) | |
