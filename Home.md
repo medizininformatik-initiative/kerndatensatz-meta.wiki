@@ -48,7 +48,7 @@
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulbiobank) | | |
 | | | | |
 | **Modul MolGen Befund** | | | |
-| Arbeitsversion | [IG Version 1.0.0](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Molekulargenetischer_Befundbericht/IGMIIKDSModulMolekulargenetischerBefundbericht.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/1.0.0) | |
+| Version 1.0.0 | [IG Version 1.0.0](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Molekulargenetischer_Befundbericht/IGMIIKDSModulMolekulargenetischerBefundbericht.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/1.0.0) | hl7.fhir.uv.genomics-reporting 2.0.0 <br> de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 <br> de.basisprofil.r4 1.4.0 <br> hl7.terminology.r4 5.0.0 |
 | Arbeitsversion | [Draft](https://simplifier.net/guide/modul-molgen-ig-1.0-de?version=current) | | |
 | | | | |
 | **Modul Pathologie** | | | |
