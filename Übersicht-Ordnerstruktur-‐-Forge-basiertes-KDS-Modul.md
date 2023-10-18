@@ -18,3 +18,4 @@
 - README.md
 - package.json
 - project.yaml
+- metadata-expressions.yml
