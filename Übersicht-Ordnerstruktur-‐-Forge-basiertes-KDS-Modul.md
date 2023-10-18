@@ -1,8 +1,8 @@
 - .github/workflows
 - beispiele
 - implementation-guides
-  - ImplementationGuide-<version>-DE
-  - ImplementationGuide-<version>-EN
+  - ImplementationGuide-<version>\-DE
+  - ImplementationGuide-<version>\-EN
 - logical-models
 - qc
 - capabilitystatement
