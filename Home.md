@@ -6,8 +6,8 @@
 | --- | --- | --- | --- |
 | | | | |
 | **Modul Person** | | | |
-| Version 1.0.17 | [Aktuelle Version (Simplifier.net)](https://simplifier.net/guide/modulperson-leitfaden-version1.0?version=current) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/1.0.17) | de.basisprofil.r4 0.9.13 |
-| Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulperson) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/2024.0.0-alpha1) | de.basisprofil.r4 1.4.0 |
+| Version 1.0.17 | [Aktuelle Version (Simplifier.net)](https://simplifier.net/guide/modul-person-ig-1.0-de?version=current) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/1.0.17) | de.basisprofil.r4 0.9.13 |
+| Arbeitsversion | [Draft](https://simplifier.net/mii-basismodul-person-2024) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/2024.0.0-alpha1) | de.basisprofil.r4 1.4.0 |
 | | | | |
 | **Modul Diagnose** | | |
 | Version 1.0.4 | [Aktuelle Version](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Diagnose/IGMIIKDSModulDiagnose.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/1.0.4) | de.basisprofil.r4 0.9.13, kbv.basis 1.1.3 |
