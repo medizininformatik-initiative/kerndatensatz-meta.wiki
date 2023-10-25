@@ -14,7 +14,7 @@
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-moduldiagnosen) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/2.0.0-alpha3) | de.basisprofil.r4 1.0.0 |
 | | | | |
 | **Modul Prozedur** | | |
-| Version 1.0.8 | [Aktuelle Version](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Prozeduren/IGMIIKDSModulProzedur.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.prozedur/1.0.8) | de.basisprofil.r4 0.9.13 |
+| Version 1.0.8 | [Aktuelle Version](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Prozeduren/IGMIIKDSModulProzedur.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.prozedur/1.0.8) | de.basisprofil.r4 0.9.13, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
 | Arbeitsversion | [Draft](https://simplifier.net/mii-basismodul-prozedur-2024) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.prozedur/2.0.0-alpha5) | de.basisprofil.r4 1.3.2 |
 | | | | |
 | **Modul Fall** | | |
