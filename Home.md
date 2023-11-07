@@ -7,7 +7,7 @@
 | | | | |
 | **Modul Person** | | | |
 | Version 1.0.17 | [Aktuelle Version](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Person/IGMIIKDSModulPerson.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/1.0.17) | de.basisprofil.r4 0.9.13, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
-| Arbeitsversion 2024.0.0 | [Draft](https://simplifier.net/mii-basismodul-person-2024) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/2024.0.0-alpha1) | de.basisprofil.r4 1.4.0 |
+| Arbeitsversion 2024.0.0 | [Draft](https://simplifier.net/mii-basismodul-person-2024) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/2024.0.0-alpha1) | de.basisprofil.r4 1.4.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
 | | | | |
 | **Modul Diagnose** | | |
 | Version 1.0.4 | [Aktuelle Version](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Diagnose/IGMIIKDSModulDiagnose.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/1.0.4) | de.basisprofil.r4 0.9.13, kbv.basis 1.1.3 |
