@@ -7,19 +7,19 @@
 | | | | |
 | **Modul Person** | | | |
 | Version 1.0.17 | [Aktuelle Version](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Person/IGMIIKDSModulPerson.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/1.0.17) | de.basisprofil.r4 0.9.13, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
-| Arbeitsversion 2024.0.0 | [Draft](https://simplifier.net/mii-basismodul-person-2024) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/2024.0.0-alpha1) | de.basisprofil.r4 1.4.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
+| Arbeitsversion 2024.0.0-ballot | [Draft](https://simplifier.net/mii-basismodul-person-2024) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/2024.0.0-ballot) | de.basisprofil.r4 1.4.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
 | | | | |
 | **Modul Diagnose** | | |
 | Version 1.0.4 | [Aktuelle Version](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Diagnose/IGMIIKDSModulDiagnose.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/1.0.4) | de.basisprofil.r4 0.9.13, kbv.basis 1.1.3 |
-| Arbeitsversion 2024.0.0 | [Draft](https://simplifier.net/MII-Basismodul-Diagnose-2024) | [Package](https://simplifier.net/MII-Basismodul-Diagnose-2024/~packages) | de.basisprofil.r4 1.4.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
+| Arbeitsversion 2024.0.0-ballot | [Draft](https://simplifier.net/MII-Basismodul-Diagnose-2024) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/2024.0.0-ballot) | de.basisprofil.r4 1.4.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
 | | | | |
 | **Modul Prozedur** | | |
 | Version 1.0.8 | [Aktuelle Version](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Prozeduren/IGMIIKDSModulProzedur.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.prozedur/1.0.8) | de.basisprofil.r4 0.9.13, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
-| Arbeitsversion 2024.0.0 | [Draft](https://simplifier.net/MII-Basismodul-Diagnose-2024) | [Package](https://simplifier.net/MII-Basismodul-Prozedur-2024/~packages) | de.basisprofil.r4 1.4.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
+| Arbeitsversion 2024.0.0-ballot | [Draft](https://simplifier.net/MII-Basismodul-Diagnose-2024) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.prozedur/2024.0.0-ballot) | de.basisprofil.r4 1.4.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
 | | | | |
 | **Modul Fall** | | |
 | Version 1.0.1 | [Aktuelle Version (IG v1.0.0)](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Fall/IGMIIKDSModulFall.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.fall/1.0.1) |  |
-| Arbeitsversion 2024.0.0 | [Draft](https://simplifier.net/medizininformatikinitiative-modulfall) | [Package](https://simplifier.net/MedizininformatikInitiative-ModulFall/~packages) | de.basisprofil.r4 1.4.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 | 
+| Arbeitsversion 2024.0.0-ballot | [Draft](https://simplifier.net/medizininformatikinitiative-modulfall) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.fall/2024.0.0-ballot) | de.basisprofil.r4 1.4.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 | 
 | | | | |
 | **Modul Laborbefund** | | |
 | Version 1.0.6 | [Aktuelle Version](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Laborbefund/IGMIIKDSModulLabor.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/1.0.6) | hl7.fhir.uv.ips 1.0.0 |
