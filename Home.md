@@ -59,4 +59,4 @@
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten) | | |
 | | | | |
 | **Modul Symptome** | | | |
-| Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-symptome) | | |
+| Arbeitsversion 2024.0.0-ballot | [Draft](https://simplifier.net/medizininformatikinitiative-symptome) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.symptom/2024.0.0-ballot) | de.basisprofil.r4 1.4.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
