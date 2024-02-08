@@ -1,5 +1,3 @@
-## Namenskonventionen für die Erstellung von FHIR-Ressourcen in der Medizininformatik-Initiative
-
 ### Allgemeines
 * Möglichst eindeutige und prägnante Beschreibung des Inhalts 
 * Für CodeSystems und ValueSets: Konformität mit http://hl7.org/fhir/shareablecodesystem bzw. http://hl7.org/fhir/shareablevalueset wird empfohlen 
