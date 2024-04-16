@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | | | | |
 | **Modul Person** | | | |
-| Version 2024.0.0 | [Aktuelle Version](https://simplifier.net/guide/mii-ig-modul-person-2024-de) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/2024.0.0) | de.basisprofil.r4 1.4.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
+| Version 2024.0.0 | [Aktuelle Version](https://simplifier.net/guide/mii-ig-modul-person-2024-de) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/2024.0.0) | de.basisprofil.r4 1.4.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
 | | | | |
 | **Modul Diagnose** | | |
 | Version 2024.0.0 | [Aktuelle Version](https://simplifier.net/guide/mii-ig-modul-diagnose-2024-de) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/2024.0.0) | de.basisprofil.r4 1.4.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
