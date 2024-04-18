@@ -15,7 +15,7 @@
 | Version 2024.0.0 | [Aktuelle Version](https://simplifier.net/guide/mii-ig-modul-prozedur-2024-de) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.prozedur/2024.0.0) | de.basisprofil.r4 1.4.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
 | | | | |
 | **Modul Fall** | | |
-| Version 2024.0.0 | [Aktuelle Version](https://simplifier.net/guide/mii-ig-modul-fall-2024-de) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.fall/2024.0.0) | de.basisprofil.r4 1.4.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 | 
+| Version 2024.0.1 | [Aktuelle Version](https://simplifier.net/guide/mii-ig-modul-fall-2024-de) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.fall/2024.0.1) | de.basisprofil.r4 1.4.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 | 
 | | | | |
 | **Modul Laborbefund** | | |
 | Version 1.0.6 | [Aktuelle Version](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Laborbefund/IGMIIKDSModulLaborbefund.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/1.0.6) | hl7.fhir.uv.ips 1.0.0 |
