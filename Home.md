@@ -36,13 +36,17 @@
 | Kerndatensatz-Modul | Status und IG | Package | Abhängigkeiten |
 | --- | --- | --- | --- |
 | | | | |
+| **Modul Biobank** | | | |
+| Version 1.0.3 | [Aktuelle Version (IG v1.0)](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Biobank/IGMIIKDSModulBiobank.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.biobank/1.0.3) | |
+| Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulbiobank) | | |
+| | | | |
 | **Modul ICU** | | | |
 | Version 1.0.0 | [Aktuelle Version](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Intensivmedizin/IGMIIKDSModulICU.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.icu/1.0.0) | |
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modul-intensivmedizin) | | |
 | | | | |
-| **Modul Biobank** | | | |
-| Version 1.0.3 | [Aktuelle Version (IG v1.0)](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Biobank/IGMIIKDSModulBiobank.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.biobank/1.0.3) | |
-| Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulbiobank) | | |
+| **Modul Medizinische Forschungsvorhaben** | | | |
+| Version 1.0.0 | [Aktuelle Version](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.studie/1.0.0) | de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 <br> hl7.fhir.r4.core 4.0.1 | 
+| Arbeitsversion | [Draft](https://simplifier.net/medizininformatik-initiative-modul-studien) | | |
 | | | | |
 | **Modul MolGen Befund** | | | |
 | Version 1.0.0 | [IG Version 1.0.0](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Molekulargenetischer_Befundbericht/IGMIIKDSModulMolekulargenetischerBefundbericht.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/1.0.0) | hl7.fhir.uv.genomics-reporting 2.0.0 <br> de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 <br> de.basisprofil.r4 1.4.0 <br> hl7.terminology.r4 5.0.0 |
