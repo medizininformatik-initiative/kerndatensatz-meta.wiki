@@ -36,6 +36,9 @@
 | Kerndatensatz-Modul | Status und IG | Package | Abhängigkeiten |
 | --- | --- | --- | --- |
 | | | | |
+| **Modul Bildgebung** | | | |
+| Arbeitsversion 2025.0.0-ballot | [Draft](https://simplifier.net/medizininformatik-initiative-modul-bildgebung) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.bildgebung/2025.0.0-ballot) | |
+| | | | |
 | **Modul Biobank** | | | |
 | Version 1.0.3 | [Aktuelle Version (IG v1.0)](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Biobank/IGMIIKDSModulBiobank.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.biobank/1.0.3) | |
 | Arbeitsversion | [Draft](https://simplifier.net/medizininformatikinitiative-modulbiobank) | | |
