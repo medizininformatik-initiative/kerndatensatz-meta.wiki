@@ -63,3 +63,6 @@
 | | | | |
 | **Modul Symptome** | | | |
 | Arbeitsversion 2024.0.0-ballot | [Draft](https://simplifier.net/medizininformatikinitiative-symptome) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.symptom/2024.0.0-ballot) | de.basisprofil.r4 1.4.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
+| **Modul Onkologie** | | | |
+| Arbeitsversion 2025.0.0 | [Draft](https://simplifier.net/MedizininformatikInitiative-ModulOnkologie/) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.onkologie/2024.0.0-ballot) | de.basisprofil.r4 1.5.0, de.medizininformatikinitiative.kerndatensatz.meta 1.0.3 |
+
