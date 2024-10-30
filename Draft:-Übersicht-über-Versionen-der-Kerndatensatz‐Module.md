@@ -1,3 +1,8 @@
+**TODO: Flussdiagramm des Status: (Planung/Findungsphase -> Eingerichtet -> Modellierung abgeschlossen -> in Ballotierung -> Veröffentlicht)**
+
+**TODO: Hinweis auf den ZULIP Chat und die Möglichkeit Issues zu erstellen**
+
+
 | Kerndatensatz-Modul       | Status                     | gültig von*    | gültig bis*    | IG                                                                                                                          | Package                                                                                                          | Releasenotes |
 |---------------------------|----------------------------|----------------|----------------|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|--------------|
 |                           |                            |                |                |                                                                                                                             |                                                                                                                  |              |
@@ -25,3 +30,6 @@
 | **Modul Consent**         |                            |                |                |                                                                                                                             |                                                                                                                  |              |
 | Version 1.0.4-MII-KDS-MM2 | veröffentlicht             |                |                | [MII-Homepage](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Consent/IGMIIKDSModulConsent.html)           | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.consent)                  |              |
 | Arbeitsversion            | Modellierung abgeschlossen |                |                | [](https://simplifier.net/medizininformatikinitiative-modulconsent)                                                         |                                                                                                                  |              |
+
+**TODO: Liste der Erweiterungsmodule erstellen**
+**TODO: Hinweis die MII Releaseplanung und was Gültigkeit in diesem Zusammenhang bedeutet**
