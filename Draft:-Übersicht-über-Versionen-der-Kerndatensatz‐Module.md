@@ -1,32 +1,4 @@
-**TODO: Flussdiagramm des Status: (Planung/Findungsphase -> Eingerichtet -> Modellierung abgeschlossen -> in Ballotierung -> Veröffentlicht)**
-
-Die Entwicklung der Kerndatensatzmodule folgt den Vorgaben der KDS-Governance. Der Status einer Version eines KDS-Moduls ergibt sich aus dem Stand des Entwicklungsprozesses. Folgende Status werden unterschieden:
-1. KDS-Modul ist in Planung 
-
-     Der Bedarf für das KDS-Modul wurde formuliert. Es folgen Anforderungsermittlung, inhaltliche Abgrenzung und Zusammenstallung eines Teams.
-
-2. KDS-Modul ist eingerichtet (nur beim erstmalien Durchlauf erforderlich)
-
-     Es liegt ein NSG-Beschluss auf der Basis einer Modulbeschreibung vor. Es folgt die Informationsmodellierung und die Analyse bestehender Arbeiten.
-
-3. Die Informationsmodellierung ist abgeschlossen (nur bei Änderungen am Informationsmodell erforderlich)
-
-     Es liegt ein NSG-Beschluss auf der Basis eines Informationsmodells für das KDS-Modul vor. Es folgt die Fertigstellung der technischen Umsetzung (Profilierung, IG-Erstellung).
-
-4. Die KDS-Modulversion durchläuft die Ballotierung (nur bei Änderungen am Informationsmodell erforderlich)
-
-     Die Ankündigung zur Ballotierung ist verschickt. Es folgt die Kommentierungsphase, in der das KDS-Modul nach technischen und inhaltlichen Gesichtspunkten geprüft werden soll. Eine Beteiligung der DIZ an der Prüfung und Kommentierung ist ausdrücklich erwünscht. Die eingegangenen Kommentare werden anschließend im Team aufgearbeitet und beantwortet.
-
-5. Die KDS-Modulversion ist zur Veröffentlichung freigegeben
-
-     Es liegt ein NSG-Beschluss zur Veröffentlichung vor. Das KDS-Modul steht anschließend zur Umsetzung durch die DIZ zur Verfügung. Ein produktiver Einsatz soll zum Zeitpunkt des Releasewechsels erfolgen. 
-
-6. Die KDS-Modulversion ist veraltet
-
-     Mit dem Releasewechsel auf eine zur Verfügung stehende, neue Modulversion verliert die Vorgängerversion ihre Gültigkeit.
-
-**TODO: Hinweis auf den ZULIP Chat und die Möglichkeit Issues zu erstellen**
-
+## Versionen der MII-Kerndatensatz-Module
 
 | Kerndatensatz-Modul       | Status                     | gültig von*    | gültig bis*    | IG                                                                                                                          | Package                                                                                                          | Releasenotes |
 |---------------------------|----------------------------|----------------|----------------|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|--------------|
@@ -58,4 +30,46 @@ Die Entwicklung der Kerndatensatzmodule folgt den Vorgaben der KDS-Governance. D
 
 **TODO: Liste der Erweiterungsmodule erstellen**
 
+## Erläuterung: Status der MII-Kerndatensatz-Module
+
+**TODO: Flussdiagramm des Status: (Planung/Findungsphase -> Eingerichtet -> Modellierung abgeschlossen -> in Ballotierung -> Veröffentlicht)**
+
+Die Entwicklung der Kerndatensatzmodule folgt den Vorgaben der KDS-Governance. Der Status einer Version eines KDS-Moduls ergibt sich aus dem Stand des Entwicklungsprozesses. Folgende Status werden unterschieden:
+1. KDS-Modul ist in Planung 
+
+     Der Bedarf für das KDS-Modul wurde formuliert. Es folgen Anforderungsermittlung, inhaltliche Abgrenzung und Zusammenstallung eines Teams.
+
+2. KDS-Modul ist eingerichtet (nur beim erstmalien Durchlauf erforderlich)
+
+     Es liegt ein NSG-Beschluss auf der Basis einer Modulbeschreibung vor. Es folgt die Informationsmodellierung und die Analyse bestehender Arbeiten.
+
+3. Die Informationsmodellierung ist abgeschlossen (nur bei Änderungen am Informationsmodell erforderlich)
+
+     Es liegt ein NSG-Beschluss auf der Basis eines Informationsmodells für das KDS-Modul vor. Es folgt die Fertigstellung der technischen Umsetzung (Profilierung, IG-Erstellung).
+
+4. Die KDS-Modulversion durchläuft die Ballotierung (nur bei Änderungen am Informationsmodell erforderlich)
+
+     Die Ankündigung zur Ballotierung ist verschickt. Es folgt die Kommentierungsphase, in der das KDS-Modul nach technischen und inhaltlichen Gesichtspunkten geprüft werden soll. Eine Beteiligung der DIZ an der Prüfung und Kommentierung ist ausdrücklich erwünscht. Die eingegangenen Kommentare werden anschließend im Team aufgearbeitet und beantwortet.
+
+5. Die KDS-Modulversion ist zur Veröffentlichung freigegeben
+
+     Es liegt ein NSG-Beschluss zur Veröffentlichung vor. Das KDS-Modul steht anschließend zur Umsetzung durch die DIZ zur Verfügung. Ein produktiver Einsatz soll zum Zeitpunkt des Releasewechsels erfolgen. 
+
+6. Die KDS-Modulversion ist veraltet
+
+     Mit dem Releasewechsel auf eine zur Verfügung stehende, neue Modulversion verliert die Vorgängerversion ihre Gültigkeit.
+
+
+## Erläuterung: Gültigkeit der MII-Kerndatensatz-Module
+
 **TODO: Hinweis die MII Releaseplanung und was Gültigkeit in diesem Zusammenhang bedeutet**
+
+## Feedback zu den MII-Kerndatensatz-Modulen
+
+Bei konkreten Problemen oder Verbesserungsvorschlägen bitte das Issue Management im jeweiligen GitHub-Repository des betreffenden Moduls nutzen:
+
+* [Übersicht aller Kerndatensatz-Repositories im GitHub](https://github.com/orgs/medizininformatik-initiative/repositories?q=kerndatensatzmodul)
+
+Für Fragen oder Diskussionen zu Details sind Streams im MII-Zulipchat verfügbar:
+
+* [MII-Zulipchat (Login notwendig)](https://mii.zulipchat.com)
