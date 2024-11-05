@@ -40,7 +40,7 @@
 |  |  |  |  |  |  |
 | **Modul Bioprobendaten** |  |  |  |  |  |
 | Version 1.0.3 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Biobank/IGMIIKDSModulBiobank.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.biobank/1.0.3) |
-| Arbeitsversion |  | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulbiobank) |  |
+| Arbeitsversion | in Überarbeitung | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulbiobank) |  |
 |  |  |  |  |  |  |
 | **Modul ICU** |  |  |  |  |  |
 | Version 1.0.0 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Intensivmedizin/IGMIIKDSModulICU.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.icu/1.0.0) |
