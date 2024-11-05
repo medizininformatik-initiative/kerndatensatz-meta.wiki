@@ -5,72 +5,70 @@
 | **BASISMODULE** |  |  |  |  |  |
 |  |  |  |  |  |  |
 | **Modul Person** |  |  |  |  |  |
-| Version 2024.0.0 | veröffentlicht | **01.07.2024** |  | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Person_Version_2/MIIIGModulPerson.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/2024.0.0) |
+| Version 2024.0.0 | veröffentlicht | **01.07.2024** | **31.05.2024** | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Person_Version_2/MIIIGModulPerson.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/2024.0.0) |
+| Arbeitsversion | in Überarbeitung | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/MII-Basismodul-Prozedur-2024) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.prozedur/2025.0.0-alpha1) |
 |  |  |  |  |  |  |
 | **Modul Diagnose** |  |  |  |  |  |
-| Version 2024.0.0 | veröffentlicht | **01.07.2024** |  | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Diagnose_Version_2/MIIIGModulDiagnose.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/2024.0.0) |
+| Version 2024.0.0 | veröffentlicht | **01.07.2024** | **31.05.2024** | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Diagnose_Version_2/MIIIGModulDiagnose.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/2024.0.0) |
 |  |  |  |  |  |  |
 | **Modul Prozedur** |  |  |  |  |  |
-| Version 2024.0.0 | veröffentlicht | **01.07.2024** |  | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Prozedur_Version_2/MIIIGModulProzedur.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.prozedur/2024.0.0) |
+| Version 2024.0.0 | veröffentlicht | **01.07.2024** | **31.05.2024** | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Prozedur_Version_2/MIIIGModulProzedur.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.prozedur/2024.0.0) |
 |  |  |  |  |  |  |
 | **Modul Fall** |  |  |  |  |  |
-| Version 2024.0.1 | veröffentlicht | **01.07.2024** |  | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Fall_Version_2/MIIIGModulFall.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.fall/2024.0.1) |
+| Version 2024.0.1 | veröffentlicht | **01.07.2024** | **31.05.2024** | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Fall_Version_2/MIIIGModulFall.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.fall/2024.0.1) |
 |  |  |  |  |  |  |
 | **Modul Laborbefund** |  |  |  |  |  |
-| Version 1.0.6 | veröffentlicht | **01.07.2024** |  | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Laborbefund/IGMIIKDSModulLaborbefund.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/1.0.6) |
-| Arbeitsversion | in Ballotierung | 01.06.2025 | 30.05.2026 | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modullabor) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/1.0.7-alpha1) |
+| Version 1.0.6 | veröffentlicht | **01.07.2024** | **31.05.2024** | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Laborbefund/IGMIIKDSModulLaborbefund.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/1.0.6) |
+| Arbeitsversion | in Ballotierung | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modullabor) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/1.0.7-alpha1) |
 |  |  |  |  |  |  |
 | **Modul Medikation** |  |  |  |  |  |
 | Version 1.0.11 | veraltet |  | 30.06.2024 |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/1.0.11) |
-| Version 2.0.0 | veröffentlicht | **01.07.2024** | **30.05.2025** | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medikation_Version_2/MIIIGModulMedikation.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2.0.0) |
-| Arbeitsversion | Modellierung abgeschlossen |  |  | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulmedikation) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2.0.0-ballot1) |
+| Version 2.0.0 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medikation_Version_2/MIIIGModulMedikation.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2.0.0) |
+| Arbeitsversion | Modellierung abgeschlossen | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulmedikation) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2.0.0-ballot1) |
 |  |  |  |  |  |  |
 | **Modul Consent** |  |  |  |  |  |
-| Version 1.0.4-MII-KDS-MM2 | veröffentlicht | **01.07.2024** |  | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Consent/IGMIIKDSModulConsent.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.consent) |
-| Arbeitsversion | Modellierung abgeschlossen |  |  | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulconsent) |  |
-|  &nbsp; |  |  |  |  |  |
+| Version 1.0.4-MII-KDS-MM2 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Consent/IGMIIKDSModulConsent.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.consent) |
+| Arbeitsversion | Modellierung abgeschlossen | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulconsent) |  |
+| &nbsp;  |  |  |  |  |  |
 | **ERWEITERUNGSMODULE** |  |  |  |  |  |
 |  |  |  |  |  |  |
 | **Modul Bildgebende Verfahren** |  |  |  |  |  |
-| Version 2025.0.0-ballot | in Freigabe |  |  | [simplifier.net](https://simplifier.net/medizininformatik-initiative-modul-bildgebung) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.bildgebung/2025.0.0-ballot) |
+| Version 2025.0.0-ballot | in Freigabe | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/medizininformatik-initiative-modul-bildgebung) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.bildgebung/2025.0.0-ballot) |
 |  |  |  |  |  |  |
 | **Modul Bioprobendaten** |  |  |  |  |  |
-| Version 1.0.3 | veröffentlicht | **01.07.2024** |  | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Biobank/IGMIIKDSModulBiobank.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.biobank/1.0.3) |
-| Arbeitsversion |  |  |  | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulbiobank) |  |
+| Version 1.0.3 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Biobank/IGMIIKDSModulBiobank.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.biobank/1.0.3) |
+| Arbeitsversion |  | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulbiobank) |  |
 |  |  |  |  |  |  |
 | **Modul ICU** |  |  |  |  |  |
-| Version 2025.0.0-ballot | in Ballotierung |  |  | [simplifier.net](https://simplifier.net/MedizininformatikInitiative-Modul-Intensivmedizin/) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.icu/2025.0.0-ballot) |
-| Version 1.0.0 | veröffentlicht | **01.07.2024** |  | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Intensivmedizin/IGMIIKDSModulICU.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.icu/1.0.0) |
-| Arbeitsversion |  |  |  | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modul-intensivmedizin) |  |
+| Version 1.0.0 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Intensivmedizin/IGMIIKDSModulICU.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.icu/1.0.0) |
+| Version 2025.0.0-ballot | in Ballotierung | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/MedizininformatikInitiative-Modul-Intensivmedizin/) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.icu/2025.0.0-ballot) |
 |  |  |  |  |  |  |
 | **Modul Kardiologie** |  |  |  |  |  |
-| Arbeitsversion |  |  |  | [simplifier.net](https://simplifier.net/MII-Erweiterungsmodul-Kardiologie) |  |
+| Arbeitsversion | eingerichtet |  |  | [simplifier.net](https://simplifier.net/MII-Erweiterungsmodul-Kardiologie) |  |
 |  |  |  |  |  |  |
 | **Modul Medizinisches Forschungsvorhaben** |  |  |  |  |  |
-| Version 1.0.0 |  | **01.07.2024** |  | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.studie/1.0.0) |
-| Arbeitsversion |  |  |  | [simplifier.net](https://simplifier.net/medizininformatik-initiative-modul-studien) |  |
+| Version 1.0.0 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.studie/1.0.0) |
 |  |  |  |  |  |  |
 | **Modul Mikrobiologie** |  |  |  |  |  |
-| Version 2024.0.0 | veröffentlicht | **01.07.2024** |  | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Mikrobiologie/IGMIIModulMikrobiologie.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2024.0.0) |
+| Version 2024.0.0 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Mikrobiologie/IGMIIModulMikrobiologie.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2024.0.0) |
 |  |  |  |  |  |  |
 | **Modul Molekulares Tumorboard** |  |  |  |  |  |
 | Arbeitsversion | Modellierung abgeschlossen |  |  | [simplifier.net](https://simplifier.net/mii-erweiterungsmodul-molekulares-tumorboard) |  |
 |  |  |  |  |  |  |
 | **Modul Molekulargenetischer Befund** |  |  |  |  |  |
-| Version 1.0.0 | veröffentlicht | **01.07.2024** |  | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Molekulargenetischer_Befundbericht/IGMIIKDSModulMolekulargenetischerBefundbericht.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/1.0.0) |
-| Arbeitsversion |  |  |  | [simplifier.net](https://simplifier.net/guide/modul-molgen-ig-1.0-de?version=current) |  |
+| Version 1.0.0 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Molekulargenetischer_Befundbericht/IGMIIKDSModulMolekulargenetischerBefundbericht.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/1.0.0) |
 |  |  |  |  |  |  |
 | **Modul Onkologie** |  |  |  |  |  |
-| Arbeitsversion |  |  |  | [simplifier.net](https://simplifier.net/MedizininformatikInitiative-ModulOnkologie/) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.onkologie/2024.0.0-ballot) |
+| Arbeitsversion | in Freigabe | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/MedizininformatikInitiative-ModulOnkologie/) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.onkologie/2024.0.0-ballot) |
 |  |  |  |  |  |  |
 | **Modul Pathologiebefund** |  |  |  |  |  |
-| Version 1.0.0 | veröffentlicht | **01.07.2024** |  | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulpathologie) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.patho/1.0.0) |
+| Version 1.0.0 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Pathologie_Befund/MII-IG-KDS-Modul-Pathologie-Befund-Index.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.patho/1.0.0) |
 |  |  |  |  |  |  |
 | **Modul Strukturdaten** |  |  |  |  |  |
 | Arbeitsversion |  |  |  | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten) |  |
 |  |  |  |  |  |  |
 | **Modul Symptom / klinischer Phänotyp** |  |  |  |  |  |
-| Arbeitsversion |  |  |  | [simplifier.net](https://simplifier.net/medizininformatikinitiative-symptome) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.symptom/2024.0.0-ballot) |
+| Arbeitsversion | in Freigabe | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/medizininformatikinitiative-symptome) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.symptom/2024.0.0-ballot) |
 
 ## Erläuterung: Status der MII-Kerndatensatz-Module
 
