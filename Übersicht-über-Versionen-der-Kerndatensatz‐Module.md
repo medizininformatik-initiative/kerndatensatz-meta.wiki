@@ -10,12 +10,15 @@
 |  |  |  |  |  |  |
 | **Modul Diagnose** |  |  |  |  |  |
 | Version 2024.0.0 | veröffentlicht | **01.07.2024** | **31.05.2024** | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Diagnose_Version_2/MIIIGModulDiagnose.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/2024.0.0) |
+| Arbeitsversion | in Überarbeitung | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/mii-basismodul-diagnose-2024) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/2025.0.0-alpha1) |
 |  |  |  |  |  |  |
 | **Modul Prozedur** |  |  |  |  |  |
 | Version 2024.0.0 | veröffentlicht | **01.07.2024** | **31.05.2024** | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Prozedur_Version_2/MIIIGModulProzedur.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.prozedur/2024.0.0) |
+| Arbeitsversion | in Überarbeitung | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/mii-basismodul-prozedur-2024) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.prozedur/2025.0.0-alpha1) |
 |  |  |  |  |  |  |
 | **Modul Fall** |  |  |  |  |  |
 | Version 2024.0.1 | veröffentlicht | **01.07.2024** | **31.05.2024** | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Fall_Version_2/MIIIGModulFall.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.fall/2024.0.1) |
+| Arbeitsversion | in Überarbeitung | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulfall) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.fall/2025.0.0-alpha1) |
 |  |  |  |  |  |  |
 | **Modul Laborbefund** |  |  |  |  |  |
 | Version 1.0.6 | veröffentlicht | **01.07.2024** | **31.05.2024** | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Laborbefund/IGMIIKDSModulLaborbefund.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/1.0.6) |
@@ -69,7 +72,6 @@
 |  |  |  |  |  |  |
 | **Modul Symptom / klinischer Phänotyp** |  |  |  |  |  |
 | Arbeitsversion | in Freigabe | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/medizininformatikinitiative-symptome) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.symptom/2024.0.0-ballot) |
-
 ## Erläuterung: Status der MII-Kerndatensatz-Module
 
 Die Entwicklung der Kerndatensatzmodule folgt den Vorgaben der KDS-Governance. Der Status einer Version eines KDS-Moduls ergibt sich aus dem Stand des Entwicklungsprozesses. Folgende Status werden unterschieden:
