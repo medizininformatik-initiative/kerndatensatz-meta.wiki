@@ -100,9 +100,13 @@ Die Entwicklung der Kerndatensatzmodule folgt den Vorgaben der KDS-Governance. D
      Mit dem Releasewechsel auf eine zur Verfügung stehende, neue Modulversion verliert die Vorgängerversion ihre Gültigkeit.
 
 
-## Erläuterung: Gültigkeit der MII-Kerndatensatz-Module
+## Erläuterung: Gültigkeit und Versionierung der MII-Kerndatensatz-Module
 
 Mit Inkrafttreten der MII-Releaseplanung werden die Infrastruktur und damit die jeweils genutzte Version der Kerndatensatz-Module jährlich überarbeitet. Damit ergeben sich Gültigkeitszeiträume für Modulversionen, die in der oberstehenden Tabelle mit angegeben sind.
+
+Für die Versionierung der Module wird Calender Versioning (CalVer) mit Versionsnummern versehen. Als Grundlage der Versionierung wird ein Schema der Form YYYY.MINOR.PATCH (Beispiel: 2024.0.3) verwendet.
+
+Bei Modulen, die noch nicht behobene Inkonsistenzen zwischen der Versionsnummer auf der Startseite des Implementation-Guide-Dokuments und der Versionsnummer des zugehörigen Package bestehen, wird in obenstehender Tabelle die Versionsnummer der Package aufgeführt
 
 ## Feedback zu den MII-Kerndatensatz-Modulen
 
