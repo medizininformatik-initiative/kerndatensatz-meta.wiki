@@ -1,6 +1,6 @@
 ## Versionen der MII-Kerndatensatz-Module
 
-|  | Status | gültig von* | gültig bis* | Implementation Guide | Package + Release Notes |
+|  | Status | gültig von | gültig bis | Implementation Guide | Package + Release Notes |
 |---|---|---|---|---|---|
 | **BASISMODULE** |  |  |  |  |  |
 |  |  |  |  |  |  |
@@ -25,13 +25,13 @@
 | Arbeitsversion | in Ballotierung | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modullabor) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/1.0.7-alpha1) |
 |  |  |  |  |  |  |
 | **Modul Medikation** |  |  |  |  |  |
-| Version 1.0.11 | veraltet |  | 30.06.2024 |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/1.0.11) |
+| Version 1.0.11 | veraltet |  | |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/1.0.11) |
 | Version 2.0.0 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medikation_Version_2/MIIIGModulMedikation.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2.0.0) |
 | Arbeitsversion | Modellierung abgeschlossen | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulmedikation) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2.0.0-ballot1) |
 |  |  |  |  |  |  |
 | **Modul Consent** |  |  |  |  |  |
 | Version 1.0.4-MII-KDS-MM2 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Consent/IGMIIKDSModulConsent.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.consent) |
-| Arbeitsversion | Modellierung abgeschlossen | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulconsent) |  |
+| Arbeitsversion | Modellierung abgeschlossen | | | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulconsent) | n/a |
 | &nbsp;  |  |  |  |  |  |
 | **ERWEITERUNGSMODULE** |  |  |  |  |  |
 |  |  |  |  |  |  |
@@ -47,7 +47,7 @@
 | Version 2025.0.0-ballot | in Ballotierung | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/MedizininformatikInitiative-Modul-Intensivmedizin/) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.icu/2025.0.0-ballot) |
 |  |  |  |  |  |  |
 | **Modul Kardiologie** |  |  |  |  |  |
-| Arbeitsversion | eingerichtet |  |  | [simplifier.net](https://simplifier.net/MII-Erweiterungsmodul-Kardiologie) |  |
+| Arbeitsversion | eingerichtet |  |  | [simplifier.net](https://simplifier.net/MII-Erweiterungsmodul-Kardiologie) | n/a |
 |  |  |  |  |  |  |
 | **Modul Medizinisches Forschungsvorhaben** |  |  |  |  |  |
 | Version 1.0.0 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.studie/1.0.0) |
@@ -56,7 +56,7 @@
 | Version 2024.0.0 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Mikrobiologie/IGMIIModulMikrobiologie.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2024.0.0) |
 |  |  |  |  |  |  |
 | **Modul Molekulares Tumorboard** |  |  |  |  |  |
-| Arbeitsversion | Modellierung abgeschlossen |  |  | [simplifier.net](https://simplifier.net/mii-erweiterungsmodul-molekulares-tumorboard) |  |
+| Arbeitsversion | Modellierung abgeschlossen |  |  | [simplifier.net](https://simplifier.net/mii-erweiterungsmodul-molekulares-tumorboard) | n/a |
 |  |  |  |  |  |  |
 | **Modul Molekulargenetischer Befund** |  |  |  |  |  |
 | Version 1.0.0 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Molekulargenetischer_Befundbericht/IGMIIKDSModulMolekulargenetischerBefundbericht.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/1.0.0) |
@@ -68,41 +68,45 @@
 | Version 1.0.0 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Pathologie_Befund/MII-IG-KDS-Modul-Pathologie-Befund-Index.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.patho/1.0.0) |
 |  |  |  |  |  |  |
 | **Modul Strukturdaten** |  |  |  |  |  |
-| Arbeitsversion |  |  |  | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten) |  |
+| Arbeitsversion | eingerichtet |  |  | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulstrukturdaten) | n/a |
 |  |  |  |  |  |  |
 | **Modul Symptom / klinischer Phänotyp** |  |  |  |  |  |
 | Arbeitsversion | in Freigabe | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/medizininformatikinitiative-symptome) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.symptom/2024.0.0-ballot) |
 ## Erläuterung: Status der MII-Kerndatensatz-Module
 
 Die Entwicklung der Kerndatensatzmodule folgt den Vorgaben der KDS-Governance. Der Status einer Version eines KDS-Moduls ergibt sich aus dem Stand des Entwicklungsprozesses. Folgende Status werden unterschieden:
-1. KDS-Modul ist in Planung 
+1. KDS-Modul ist _**geplant**_.
 
-     Der Bedarf für das KDS-Modul wurde formuliert. Es folgen Anforderungsermittlung, inhaltliche Abgrenzung und Zusammenstallung eines Teams.
+     Der Bedarf für das KDS-Modul wurde formuliert. Es folgen Anforderungsermittlung, inhaltliche Abgrenzung und Zusammenstellung eines Teams.
 
-2. KDS-Modul ist eingerichtet (nur beim erstmalien Durchlauf erforderlich)
+2. KDS-Modul ist _**eingerichtet**_ (nur beim erstmaligen Durchlauf erforderlich).
 
      Es liegt ein NSG-Beschluss auf der Basis einer Modulbeschreibung vor. Es folgt die Informationsmodellierung und die Analyse bestehender Arbeiten.
 
-3. Die Informationsmodellierung ist abgeschlossen (nur bei Änderungen am Informationsmodell erforderlich)
+3. Es ist die Informations-_**Modellierung abgeschlossen**_ (nur bei Änderungen am Informationsmodell erforderlich).
 
      Es liegt ein NSG-Beschluss auf der Basis eines Informationsmodells für das KDS-Modul vor. Es folgt die Fertigstellung der technischen Umsetzung (Profilierung, IG-Erstellung).
 
-4. Die KDS-Modulversion durchläuft die Ballotierung (nur bei Änderungen am Informationsmodell erforderlich)
+4. Die KDS-Modulversion ist _**in Überarbeitung**_.
+
+     Eine neue Version eines bestehenden Moduls wird erarbeitet, ohne dass Änderungen am Informationsmodell erforderlich sind.
+
+5. Die KDS-Modulversion durchläuft die _**Ballotierung**_ (nur bei Änderungen am Informationsmodell erforderlich).
 
      Die Ankündigung zur Ballotierung ist verschickt. Es folgt die Kommentierungsphase, in der das KDS-Modul nach technischen und inhaltlichen Gesichtspunkten geprüft werden soll. Eine Beteiligung der DIZ an der Prüfung und Kommentierung ist ausdrücklich erwünscht. Die eingegangenen Kommentare werden anschließend im Team aufgearbeitet und beantwortet.
 
-5. Die KDS-Modulversion ist zur Veröffentlichung freigegeben
+6. Die KDS-Modulversion ist _**in Freigabe**_ zur Veröffentlichung oder _**veröffentlicht**_.
 
-     Es liegt ein NSG-Beschluss zur Veröffentlichung vor. Das KDS-Modul steht anschließend zur Umsetzung durch die DIZ zur Verfügung. Ein produktiver Einsatz soll zum Zeitpunkt des Releasewechsels erfolgen. 
+     Es liegt ein NSG-Beschluss zur Veröffentlichung vor. Das KDS-Modul steht anschließend zur Umsetzung durch die DIZ zur Verfügung. Der produktive Einsatz erfolgt ab dem Zeitpunkt des Releasewechsels. 
 
-6. Die KDS-Modulversion ist veraltet
+7. Die KDS-Modulversion ist _**veraltet**_.
 
      Mit dem Releasewechsel auf eine zur Verfügung stehende, neue Modulversion verliert die Vorgängerversion ihre Gültigkeit.
 
 
 ## Erläuterung: Gültigkeit und Versionierung der MII-Kerndatensatz-Module
 
-Mit Inkrafttreten der MII-Releaseplanung werden die Infrastruktur und damit die jeweils genutzte Version der Kerndatensatz-Module jährlich überarbeitet. Damit ergeben sich Gültigkeitszeiträume für Modulversionen, die in der oberstehenden Tabelle mit angegeben sind.
+Mit Inkrafttreten der MII-Releaseplanung werden die Infrastruktur und damit die jeweils genutzte Version der Kerndatensatz-Module jährlich überarbeitet. Damit ergeben sich Gültigkeitszeiträume für Modulversionen, die in der oberstehenden Tabelle mit angegeben sind. Module noch ohne verfügbares Package erhalten noch keinen Gültigkeitszeitraum.
 
 Für die Versionierung der Module wird Calender Versioning (CalVer) mit Versionsnummern versehen. Als Grundlage der Versionierung wird ein Schema der Form YYYY.MINOR.PATCH (Beispiel: 2024.0.3) verwendet.
 
