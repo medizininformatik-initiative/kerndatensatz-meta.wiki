@@ -1,6 +1,6 @@
 ## Versionen der MII-Kerndatensatz-Module
 
-|  | Status | gültig von* | gültig bis* | IG | Package / Release Notes |
+|  | Status | gültig von* | gültig bis* | Implementation Guide | Package + Release Notes |
 |---|---|---|---|---|---|
 | **BASISMODULE** |  |  |  |  |  |
 |  |  |  |  |  |  |
