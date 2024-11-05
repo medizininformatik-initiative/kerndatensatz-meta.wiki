@@ -31,7 +31,7 @@
 |  &nbsp; |  |  |  |  |  |
 | **ERWEITERUNGSMODULE** |  |  |  |  |  |
 |  |  |  |  |  |  |
-| **Modul Befunde bildgebender Verfahren** |  |  |  |  |  |
+| **Modul Bildgebende Verfahren** |  |  |  |  |  |
 | Version 2025.0.0-ballot | in Freigabe |  |  | [simplifier.net](https://simplifier.net/medizininformatik-initiative-modul-bildgebung) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.bildgebung/2025.0.0-ballot) |
 |  |  |  |  |  |  |
 | **Modul Bioprobendaten** |  |  |  |  |  |
@@ -46,7 +46,7 @@
 | **Modul Kardiologie** |  |  |  |  |  |
 | Arbeitsversion |  |  |  | [simplifier.net](https://simplifier.net/MII-Erweiterungsmodul-Kardiologie) |  |
 |  |  |  |  |  |  |
-| **Modul Medizinische Forschungsvorhaben** |  |  |  |  |  |
+| **Modul Medizinisches Forschungsvorhaben** |  |  |  |  |  |
 | Version 1.0.0 |  | **01.07.2024** |  | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.studie/1.0.0) |
 | Arbeitsversion |  |  |  | [simplifier.net](https://simplifier.net/medizininformatik-initiative-modul-studien) |  |
 |  |  |  |  |  |  |
@@ -56,7 +56,7 @@
 | **Modul Molekulares Tumorboard** |  |  |  |  |  |
 | Arbeitsversion | Modellierung abgeschlossen |  |  | [simplifier.net](https://simplifier.net/mii-erweiterungsmodul-molekulares-tumorboard) |  |
 |  |  |  |  |  |  |
-| **Modul MolGen Befundbericht** |  |  |  |  |  |
+| **Modul Molekulargenetischer Befund** |  |  |  |  |  |
 | Version 1.0.0 | veröffentlicht | **01.07.2024** |  | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Molekulargenetischer_Befundbericht/IGMIIKDSModulMolekulargenetischerBefundbericht.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/1.0.0) |
 | Arbeitsversion |  |  |  | [simplifier.net](https://simplifier.net/guide/modul-molgen-ig-1.0-de?version=current) |  |
 |  |  |  |  |  |  |
