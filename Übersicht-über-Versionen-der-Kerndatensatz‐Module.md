@@ -54,7 +54,7 @@
 | Version 2024.0.0 | veröffentlicht | **01.07.2024** |  | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Mikrobiologie/IGMIIModulMikrobiologie.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2024.0.0) |
 |  |  |  |  |  |  |
 | **Modul Molekulares Tumorboard** |  |  |  |  |  |
-| Arbeitsversion |  |  |  | [simplifier.net](https://simplifier.net/mii-erweiterungsmodul-molekulares-tumorboard) |  |
+| Arbeitsversion | Modellierung abgeschlossen |  |  | [simplifier.net](https://simplifier.net/mii-erweiterungsmodul-molekulares-tumorboard) |  |
 |  |  |  |  |  |  |
 | **Modul MolGen Befundbericht** |  |  |  |  |  |
 | Version 1.0.0 | veröffentlicht | **01.07.2024** |  | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Molekulargenetischer_Befundbericht/IGMIIKDSModulMolekulargenetischerBefundbericht.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/1.0.0) |
