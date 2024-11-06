@@ -1,6 +1,6 @@
 ## Versionen der MII-Kerndatensatz-Module
 
-|  | Status | gültig von | gültig bis | Implementation Guide | Package + Release Notes |
+|  | [Status](#Status) | gültig von | gültig bis | Implementation Guide | Package + Release Notes |
 |---|---|---|---|---|---|
 | **BASISMODULE** |  |  |  |  |  |
 |  |  |  |  |  |  |
@@ -72,7 +72,9 @@
 |  |  |  |  |  |  |
 | **Modul Symptom / klinischer Phänotyp** |  |  |  |  |  |
 | Arbeitsversion | in Freigabe | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/medizininformatikinitiative-symptome) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.symptom/2024.0.0-ballot) |
-## Erläuterung: Status der MII-Kerndatensatz-Module
+
+
+## Erläuterung: Status der MII-Kerndatensatz-Module {#Status}
 
 Die Entwicklung der Kerndatensatzmodule folgt den Vorgaben der KDS-Governance. Der Status einer Version eines KDS-Moduls ergibt sich aus dem Stand des Entwicklungsprozesses. Folgende Status werden unterschieden:
 1. KDS-Modul ist _**geplant**_.
