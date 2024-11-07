@@ -32,7 +32,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | Modellierung abgeschlossen | 01.06.2025 | 31.05.2026 | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulmedikation) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2.0.0-ballot1) |
 |  |  |  |  |  |  |
 | **Modul Consent** |  |  |  |  |  |
-| Version 1.0.4-MII-KDS-MM2 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Consent/IGMIIKDSModulConsent.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.consent) |
+| Version 1.0.7 | veröffentlicht | **01.07.2024** | **31.05.2025** | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Consent/IGMIIKDSModulConsent.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.consent) |
 | Arbeitsversion | Modellierung abgeschlossen | | | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulconsent) | n/a |
 | &nbsp;  |  |  |  |  |  |
 | **ERWEITERUNGSMODULE** |  |  |  |  |  |
