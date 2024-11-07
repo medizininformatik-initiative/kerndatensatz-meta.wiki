@@ -1,5 +1,7 @@
 ## Versionen der MII-Kerndatensatz-Module
 
+Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-Kerndatensatzes soll alle relevanten Informationen vor allem für Implementierende an einem Ort zusammenführen. Sie nimmt Anleihen an der [Übersicht aller ISiK-Stufen](https://fachportal.gematik.de/informationen-fuer/isik#c5807) der gematik.
+
 |  | Status | gültig von | gültig bis | Implementation Guide | Package + Release Notes |
 |---|---|---|---|---|---|
 | **BASISMODULE** |  |  |  |  |  |
