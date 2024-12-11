@@ -33,7 +33,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | **Modul Medikation** |  |  |  |
 | Version 1.0.11 | veraltet |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/1.0.11) |
 | Version 2.0.0 | veröffentlicht | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medikation_Version_2/MIIIGModulMedikation.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2.0.0) |
-| Arbeitsversion | Modellierung abgeschlossen | [simplifier.net](https://simplifier.net/mii-basismodul-medikation-2024) | [Package](https://simplifier.net/MII-Basismodul-Medikation-2024/~packages) |
+| Arbeitsversion | in Überarbeitung | [simplifier.net](https://simplifier.net/mii-basismodul-medikation-2024) | [Package](https://simplifier.net/MII-Basismodul-Medikation-2024/~packages) |
 |  |  |  |  |
 | **Modul Consent** |  |  |  |
 | Version 1.0.7 | veröffentlicht | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Consent/IGMIIKDSModulConsent.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.consent) |
