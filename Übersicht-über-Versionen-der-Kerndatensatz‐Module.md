@@ -37,6 +37,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | in Überarbeitung | [simplifier.net](https://simplifier.net/mii-basismodul-medikation-2024) | [Package](https://simplifier.net/MII-Basismodul-Medikation-2024/~packages) |
 |  |  |  |  |
 | **Modul Consent** |  |  |  |
+| Version 2025.0.0 | veröffentlicht | [Simplifier](https://simplifier.net/guide/mii-ig-modul-consent-2025) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.consent/2025.0.0) |
 | Version 1.0.7 | veröffentlicht | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Consent/IGMIIKDSModulConsent.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.consent) |
 | Arbeitsversion | Modellierung abgeschlossen | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulconsent) | n/a |
 | &nbsp; |  |  |  |
