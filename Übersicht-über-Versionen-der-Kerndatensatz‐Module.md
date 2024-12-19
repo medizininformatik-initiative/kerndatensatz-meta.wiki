@@ -44,7 +44,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | **ERWEITERUNGSMODULE** |  |  |  |
 |  |  |  |  |
 | **Modul Bildgebende Verfahren** |  |  |  |
-| Version 2025.0.0-ballot | in Freigabe | [simplifier.net](https://simplifier.net/medizininformatik-initiative-modul-bildgebung) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.bildgebung/2025.0.0-ballot) |
+| Version 2025.0.0 | veröffentlicht | [simplifier.net](https://simplifier.net/guide/mii-ig-befunde-bildgebender-verfahren-de-v2025) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.bildgebung/2025.0.0) |
 |  |  |  |  |
 | **Modul Bioprobendaten** |  |  |  |
 | Version 1.0.8 | veröffentlicht | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Biobank/IGMIIKDSModulBiobank.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.biobank/1.0.8) |
