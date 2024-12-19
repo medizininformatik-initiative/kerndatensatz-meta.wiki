@@ -69,12 +69,14 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | Modellierung abgeschlossen | [simplifier.net](https://simplifier.net/mii-erweiterungsmodul-molekulares-tumorboard) | n/a |
 |  |  |  |  |
 | **Modul Molekulargenetischer Befund** |  |  |  |
+| Version 2025.0.0 | veröffentlicht | [Simplifier]() | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/2025.0.0) |
 | Version 1.0.0 | veröffentlicht | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Molekulargenetischer_Befundbericht/IGMIIKDSModulMolekulargenetischerBefundbericht.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/1.0.0) |
 |  |  |  |  |
 | **Modul Onkologie** |  |  |  |
 | Arbeitsversion | in Freigabe | [simplifier.net](https://simplifier.net/MedizininformatikInitiative-ModulOnkologie/) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.onkologie/2024.0.0-ballot) |
 |  |  |  |  |
 | **Modul Pathologiebefund** |  |  |  |
+| Version 2025.0.2 | veröffentlicht | [Simplifier](https://simplifier.net/guide/mii-ig-modul-patho-2025) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.patho/2025.0.2) |
 | Version 1.0.0 | veröffentlicht | [MII-Website](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Pathologie_Befund/MII-IG-KDS-Modul-Pathologie-Befund-Index.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.patho/1.0.0) |
 |  |  |  |  |
 | **Modul Strukturdaten** |  |  |  |
