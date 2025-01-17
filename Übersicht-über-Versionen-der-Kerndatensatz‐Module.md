@@ -7,7 +7,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | **BASISMODULE** |  |  |  |
 |  |  |  |  |
 | **Modul Person** |  |  |  |
-| Version 2025.0.0 | veröffentlicht | [Simplifier](https://simplifier.net/guide/mii-ig-modul-person-2025) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/2025.0.0) |
+| Version 2025.0.0 | veröffentlicht | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Person_V2025/MIIIGModulPerson.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/2025.0.0) |
 | Version 2024.0.0 | veröffentlicht | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Person_Version_2/MIIIGModulPerson.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/2024.0.0) |
 | Arbeitsversion | in Überarbeitung | [simplifier.net](https://simplifier.net/mii-basismodul-person-2024) | [Package](https://simplifier.net/MII-Basismodul-Person-2024/~packages) |
 |  |  |  |  |
