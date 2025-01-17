@@ -62,7 +62,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Version 1.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.studie/1.0.0) |
 |  |  |  |  |
 | **Modul Mikrobiologie** |  |  |  |
-| Version 2025.0.1 | veröffentlicht | DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Mikrobiologie_V2025/MIIIGModulMikrobiologie.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2025.0.1) |
+| Version 2025.0.1 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Mikrobiologie_V2025/MIIIGModulMikrobiologie.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2025.0.1) |
 | Version 2024.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Mikrobiologie/IGMIIModulMikrobiologie.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2024.0.0) |
 |  |  |  |  |
 | **Modul Molekulares Tumorboard** |  |  |  |
