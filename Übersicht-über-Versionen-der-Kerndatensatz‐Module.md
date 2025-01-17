@@ -12,12 +12,12 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | in Überarbeitung | [simplifier.net](https://simplifier.net/mii-basismodul-person-2024) | [Package](https://simplifier.net/MII-Basismodul-Person-2024/~packages) |
 |  |  |  |  |
 | **Modul Diagnose** |  |  |  |
-| Version 2025.0.0 | veröffentlicht | [Simplifier](https://simplifier.net/guide/mii-ig-modul-diagnose-2025) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/2025.0.0) |
+| Version 2025.0.0 | veröffentlicht | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Diagnose_V2025/MIIIGModulDiagnose.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/2025.0.0) |
 | Version 2024.0.0 | veröffentlicht | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Diagnose_Version_2/MIIIGModulDiagnose.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/2024.0.0) |
 | Arbeitsversion | in Überarbeitung | [simplifier.net](https://simplifier.net/mii-basismodul-diagnose-2024) | [Package](https://simplifier.net/MII-Basismodul-Diagnose-2024/~packages) |
 |  |  |  |  |
 | **Modul Prozedur** |  |  |  |
-| Version 2025.0.0 | veröffentlicht | [Simplifier](https://simplifier.net/guide/mii-ig-modul-prozedur-2025) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.prozedur/2025.0.0) |
+| Version 2025.0.0 | veröffentlicht | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Prozedur_V2025/MIIIGModulProzedur.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.prozedur/2025.0.0) |
 | Version 2024.0.0 | veröffentlicht | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Prozedur_Version_2/MIIIGModulProzedur.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.prozedur/2024.0.0) |
 | Arbeitsversion | in Überarbeitung | [simplifier.net](https://simplifier.net/mii-basismodul-prozedur-2024) | [Package](https://simplifier.net/MII-Basismodul-Prozedur-2024/~packages) |
 |  |  |  |  |
