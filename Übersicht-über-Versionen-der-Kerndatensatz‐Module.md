@@ -27,7 +27,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | in Überarbeitung | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulfall) | [Package](https://simplifier.net/MedizininformatikInitiative-ModulFall/~packages) |
 |  |  |  |  |
 | **Modul Laborbefund** |  |  |  |
-| Version 2025.0.2 | veröffentlicht | [DE)](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Laborbefund_V2025/MIIIGModulLaborbefund.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/2025.0.2) |
+| Version 2025.0.2 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Laborbefund_V2025/MIIIGModulLaborbefund.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/2025.0.2) |
 | Version 1.0.6 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Laborbefund/IGMIIKDSModulLaborbefund.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/1.0.6) |
 | Arbeitsversion | in Ballotierung | [simplifier.net](https://simplifier.net/mii-basismodul-labor-2025) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/2025.0.0-alpha1) |
 |  |  |  |  |
