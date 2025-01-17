@@ -22,7 +22,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | in Überarbeitung | [simplifier.net](https://simplifier.net/mii-basismodul-prozedur-2024) | [Package](https://simplifier.net/MII-Basismodul-Prozedur-2024/~packages) |
 |  |  |  |  |
 | **Modul Fall** |  |  |  |
-| Version 2025.0.0 | veröffentlicht | [Simplifier](https://simplifier.net/guide/mii-ig-modul-fall-2025) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.fall/2025.0.0) |
+| Version 2025.0.0 | veröffentlicht | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Fall_V2025/MIIIGModulFall.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.fall/2025.0.0) |
 | Version 2024.0.1 | veröffentlicht | [MII-Webseite](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Fall_Version_2/MIIIGModulFall.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.fall/2024.0.1) |
 | Arbeitsversion | in Überarbeitung | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulfall) | [Package](https://simplifier.net/MedizininformatikInitiative-ModulFall/~packages) |
 |  |  |  |  |
