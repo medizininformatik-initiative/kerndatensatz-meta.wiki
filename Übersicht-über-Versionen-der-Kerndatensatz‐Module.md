@@ -52,7 +52,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | in Überarbeitung | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulbiobank) |  |
 |  |  |  |  |
 | **Modul Intensivmedizin** |  |  |  |
-| Version 2025.0.1 | veröffentlicht  | [DE](https://simplifier.net/guide/medizininformatikinitiative-modulicu-implementationguide2?version=current) / [EN](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Intensivmedizin_EN_V2025/MII-IG-Modul-ICU.html)| [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.icu/2025.0.0) |
+| Version 2025.0.1 | veröffentlicht  | [DE](https://simplifier.net/guide/medizininformatikinitiative-modulicu-implementationguide2?version=current) / [EN](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Intensivmedizin_EN_V2025/MII-IG-Modul-ICU.html)| [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.icu/2025.0.1) |
 | Version 1.0.0 | veraltet | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Intensivmedizin/IGMIIKDSModulICU.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.icu/1.0.0) |
 |  |  |  |  |
 | **Modul Kardiologie** |  |  |  |
