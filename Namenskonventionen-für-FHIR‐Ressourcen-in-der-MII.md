@@ -25,7 +25,8 @@ Für bestehende Module sind folgende Bezeichnungen abgestimmt:
 | Modul Molekulargenetischer Befund      | modul-molgen          | MolGen          |
 | Modul Bioprobendaten                   | modul-biobank         | Biobank         |
 | Modul Strukturdaten                    | modul-struktur        | Struktur        |
-| Modul PROs, PROMs und abgeleitete Metriken | modul-pro         | PRO
+| Modul PROs, PROMs und abgeleitete Metriken | modul-pro         | PRO             | 
+| Modul Dokument                         | modul-dokument        | Dokument        |
 
 Für zukünftig neu hinzukommende Module wird eine deutschsprachige Benennung im Singular bevorzugt. 
 
