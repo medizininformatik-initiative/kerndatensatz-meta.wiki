@@ -1,8 +1,8 @@
-# Leveraging Reusable Validation Workflows
+# Reusable Validation Workflows
 
 ## Overview
 
-This repository provides reusable GitHub Actions workflows for FHIR validation using .NET and Java-based tools. These workflows can be integrated into other repositories to validate FHIR conformance resources and examples automatically and with terminology server support.
+This repository provides reusable GitHub Actions workflows for FHIR validation using .NET and Java-based tools. These workflows can be integrated into other repositories to validate FHIR conformance resources and example instances with terminology server support.
 
 ## Available Reusable Workflows
 
@@ -44,7 +44,7 @@ jobs:
       PATH_TO_EXAMPLES: fsh-generated/resources
       JAVA_VALIDATION_ENABLED: true
       JAVA_VALIDATION_OPTIONS: -advisor-file advisor.json -resolution-context file:fsh-generated/resources/ -show-message-ids
-      JAVA_VALIDATOR_VERSION: 6.5.15
+      JAVA_VALIDATOR_VERSION: ${{ vars.JAVA_VALIDATOR_VERSION }}
     secrets: inherit
 ```
 
