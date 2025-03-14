@@ -25,6 +25,25 @@ The reusable validation workflows are stored and published in this repository: h
 
 ## How to Use
 
+The reusable validation workflows can be used for the default FSH project structure. Here is an overview how to structure the repository with the necessary files:
+
+```
+kerndatensatzmodul
+├── .github
+|   └── workflows
+|       └── main.yml
+├── fsh-generated
+|   └── resources
+|       └── StructureDefinition-profile.json
+├── qc
+│   └── custom.rules.yaml
+├── advisor.json
+├── input
+│   └── fsh
+│       └── profile.fsh
+└── sushi-config.yaml
+```
+
 To use these workflows in another repository, create a workflow file (e.g., `.github/workflows/main.yml`) and include the following configuration:
 
 ### Example: Using the Reusable Workflows
