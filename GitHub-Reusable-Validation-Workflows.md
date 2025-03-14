@@ -6,7 +6,7 @@ This repository provides reusable GitHub Actions workflows for FHIR validation u
 
 ## Available Reusable Workflows
 
-The reusable validation workflows are stored and published in this repository: [[medizininformatik-initiative/kerndatensatz-meta](https://github.com/medizininformatik-initiative/kerndatensatz-meta)](https://github.com/medizininformatik-initiative/kerndatensatz-meta)
+The reusable validation workflows are stored and published in this repository: https://github.com/medizininformatik-initiative/kerndatensatz-meta
 
 ### Workflows
 
