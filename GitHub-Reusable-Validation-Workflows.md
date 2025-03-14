@@ -60,14 +60,14 @@ on:
 
 jobs:
   DOTNET_FHIR_VALIDATION:
-    uses: ./.github/workflows/ci_dotnet_validation.yml
+    uses: medizininformatik-initiative/kerndatensatz-meta/.github/workflows/ci_dotnet_validation.yml@master
     with:
       ref: ${{ github.event.pull_request.head.ref }}
       SUSHI_VERSION: ${{ vars.SUSHI_VERSION }}
     secrets: inherit
 
   JAVA_FHIR_VALIDATION:
-    uses: ./.github/workflows/ci_java_validation.yml
+    uses: medizininformatik-initiative/kerndatensatz-meta/.github/workflows/ci_java_validation.yml@master
     with:
       ref: ${{ github.event.pull_request.head.ref }}
       PATH_TO_CONFORMANCE_RESOURCES: fsh-generated/resources
