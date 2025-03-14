@@ -31,13 +31,13 @@ The reusable validation workflows can be used for the default FSH project struct
 kerndatensatzmodul
 ├── .github
 |   └── workflows
-|       └── main.yml
+|       └── main.yml        # Primary GitHub Action workflow file
 ├── fsh-generated
-|   └── resources
+|   └── resources           # Resources in this folder will be validated
 |       └── StructureDefinition-profile.json
 ├── qc
-│   └── custom.rules.yaml
-├── advisor.json
+│   └── custom.rules.yaml   # Simplifier quality control file
+├── advisor.json            # Java validator advisor framework file 
 ├── input
 │   └── fsh
 │       └── profile.fsh
