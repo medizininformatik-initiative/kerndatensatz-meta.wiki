@@ -34,7 +34,7 @@ kerndatensatzmodul
 |       └── main.yml        # Primary GitHub Action workflow file
 ├── fsh-generated
 |   └── resources           # Resources in this folder will be validated
-|       └── StructureDefinition-profile.json
+|       └── StructureDefinition.json
 ├── qc
 │   └── custom.rules.yaml   # Simplifier quality control file
 ├── advisor.json            # Java validator advisor framework file 
