@@ -2,16 +2,26 @@
 
 ## Overview
 
-This repository provides reusable GitHub Actions workflows for FHIR validation using .NET and Java-based tools. These workflows can be integrated into other repositories to validate FHIR conformance resources and example instances with terminology server support.
+This repository provides reusable GitHub Actions workflows for FHIR validation using .NET and the Java-based FHIR validator tool. These workflows can be integrated into other repositories to validate FHIR conformance resources and example instances with terminology server support.
 
 ## Available Reusable Workflows
 
-The reusable validation workflows are stored and published in this repository: https://github.com/medizininformatik-initiative/kerndatensatz-meta
+The reusable validation workflows are stored and published in this repository: https://github.com/medizininformatik-initiative/kerndatensatz-meta/tree/master/.github/workflows
 
 ### Workflows
 
-- **DOTNET FHIR Validation**: Uses Firely.Terminal for validation.
-- **JAVA FHIR Validation**: Uses the HL7 Java FHIR Validator.
+- **.NET FHIR Validation**:
+  - Uses Firely Terminal: https://github.com/FirelyTeam/firely-terminal-pipeline
+  - Due to limitations in the current validation pipeline, the .NET validator is configured to **always pass validation successfully and return no errors**, even when issues are present. Users are strongly advised to check the logs for potential errors and warnings that may not be reflected in the validation result.
+  - Incorporates the Simplifier Quality Control Engine, which can be utilized to check e.g. the MII naming conventions for resources. Quality control requires the following file to be present in the repository: `qc/custom.rules.yaml`. Documentation how to write rules can be found here: https://simplifier.net/docs/qualitycontrol/
+  - SUSHI is enabled by default and will compile FSH files present in the repository. If the generated FHIR files are not committed before the workflow runs, the GitHub Actions Bot will automatically commit the files located in `fsh-generated/resources/`.
+
+- **Java FHIR Validation**: 
+  - Uses the HL7 Java FHIR validator: https://confluence.hl7.org/spaces/FHIR/pages/35718580/Using+the+FHIR+Validator
+  - The validation engine uses the SU-TermServ terminology server to validate codes from terminologies such as SNOMED CT: https://www.ontoserver.mii-termserv.de/
+  - The Java FHIR validation workflow is configured to fail if errors occur.
+  - Known errors can be tolerated and suppressed by using the validator advisor framework. By default the validator output will show message ids for warnings and errors. These messages can be suppressed by id or by id and path. The workflow requires the file `advisor.json` to be present in the repository. Additional information: https://confluence.hl7.org/spaces/FHIR/pages/281216179/Validator+Advisor+Framework 
+
 
 ## How to Use
 
@@ -47,7 +57,3 @@ jobs:
       JAVA_VALIDATOR_VERSION: ${{ vars.JAVA_VALIDATOR_VERSION }}
     secrets: inherit
 ```
-
-## Additional Requirements for JAVA\_FHIR\_VALIDATION
-
-For the **JAVA\_FHIR\_VALIDATION** workflow to function properly, an `advisor.json` file is required. More details about configuring this file can be found in the HL7 documentation: [Validator Advisor Framework](https://confluence.hl7.org/spaces/FHIR/pages/281216179/Validator+Advisor+Framework)
