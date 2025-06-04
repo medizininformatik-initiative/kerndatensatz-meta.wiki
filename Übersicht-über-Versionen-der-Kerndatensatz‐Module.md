@@ -44,7 +44,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | **ERWEITERUNGSMODULE** |  |  |  |
 |  |  |  |  |
 | **Befunde bildgebender Verfahren** |  |  |  |
-| Version 2025.0.1 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Befunde_bildgebender_Verfahren_V2025/MIIIGModulBefundebildgebenderVerfahren.html) | [Package](https://simplifier.net/feeds/public/packages/de.medizininformatikinitiative.kerndatensatz.bildgebung/2025.0.1) |
+| Version 2025.0.2 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Befunde_bildgebender_Verfahren_V2025/MIIIGModulBefundebildgebenderVerfahren.html) | [Package](https://simplifier.net/feeds/public/packages/de.medizininformatikinitiative.kerndatensatz.bildgebung/2025.0.1) |
 |  |  |  |  |
 | **Bioprobendaten** |  |  |  |
 | Version 2025.0.4 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Biobank_V2025/MII-IG-Modul-Biobank.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.biobank/2025.0.4)|
