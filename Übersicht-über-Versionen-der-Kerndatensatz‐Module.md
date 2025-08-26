@@ -130,7 +130,7 @@ Für die Versionierung der Module wird Calender Versioning (CalVer) mit Versions
 
 Bei Modulen, die noch nicht behobene Inkonsistenzen zwischen der Versionsnummer auf der Startseite des Implementation-Guide-Dokuments und der Versionsnummer des zugehörigen Package bestehen, wird in obenstehender Tabelle die Versionsnummer der Package aufgeführt
 
-## Feedback zu den MII-Kerndatensatz-Modulen
+## Feedback, Hilfe und Updates zum MII-Kerndatensatz
 
 Bei konkreten Problemen oder Verbesserungsvorschlägen bitte das Issue Management im jeweiligen GitHub-Repository des betreffenden Moduls nutzen:
 
@@ -139,3 +139,7 @@ Bei konkreten Problemen oder Verbesserungsvorschlägen bitte das Issue Managemen
 Für Fragen oder Diskussionen zu Details sind Streams im MII-Zulipchat verfügbar:
 
 * [MII-Zulipchat (Login notwendig)](https://mii.zulipchat.com)
+
+Nachrichten zu Kommentierungsphasen und zur Veröffentlichung neuer Releases können Sie hier abbonieren:
+
+* [GitHub News zu KDS-Updates](https://github.com/orgs/medizininformatik-initiative/discussions/1?sort=new)
