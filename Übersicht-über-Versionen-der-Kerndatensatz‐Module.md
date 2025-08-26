@@ -77,6 +77,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Version 1.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Molekulargenetischer_Befundbericht/IGMIIKDSModulMolekulargenetischerBefundbericht.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/1.0.0) |
 |  |  |  |  |
 | **Onkologie** |  |  |  |
+| Ballot-Version | [Infos zur Kommentierungsphase](https://www.medizininformatik-initiative.de/de/ankuendigung-zur-kommentierung-des-kerndatensatzmoduls-onkologie-version-202600-der-mii) | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Onkologie/MIIIGModulOnkologie.html) | [Package & Release Notes](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.onkologie/2026.0.0-ballot) |
 | Version 2025.0.3 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Onkologie_V2025/MIIIGModulOnkologie.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.onkologie/2025.0.3) |
 | Arbeitsversion | in Überarbeitung | [simplifier.net](https://simplifier.net/MedizininformatikInitiative-ModulOnkologie/) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.onkologie/2024.0.0-ballot) |
 |  |  |  |  |
