@@ -90,7 +90,9 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 |  |  |  |  |
 | **Symptom / klinischer Phänotyp** |  |  |  |
 | Arbeitsversion | in Freigabe | [simplifier.net](https://simplifier.net/medizininformatikinitiative-symptome) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.symptom/2024.0.0-ballot) |
-
+|  |  |  |  |
+| **PRO, PROMs und abgeleitete Metriken** |  |  |  |
+| Ballot-Version| [Infos zur Kommentierungsphase](https://www.medizininformatik-initiative.de/de/ankuendigung-zur-kommentierung-des-kerndatensatzmoduls-pros-proms-und-abgeleitete-metriken-der) | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_PRO/MIIIGModulPRO.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.pros/2026.0.0-ballot) |
 
 ## Erläuterung: Status der MII-Kerndatensatz-Module
 
