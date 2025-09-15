@@ -49,6 +49,7 @@ Für zukünftig neu hinzukommende Module wird eine deutschsprachige Benennung im
 * IG: ImplementationGuide 
 * QST: Questionnaire
 * OBSDEF: ObservationDefinition 
+* MSR: Measure
 * EXA: Example 
 
 ### Sprache
