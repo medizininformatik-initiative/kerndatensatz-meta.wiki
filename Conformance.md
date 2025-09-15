@@ -1,5 +1,3 @@
-# Conformance
-
 Diese Seite beschreibt, wie Konformitätsanforderungen dokumentiert werden.
 
 ---
