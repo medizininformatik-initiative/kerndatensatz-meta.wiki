@@ -7,7 +7,7 @@ Für bestehende Module sind folgende Bezeichnungen abgestimmt:
 
 | Vollständiger Modulname                | Technischer Modulname | Abkürzung       |
 | -------------------------------------- | --------------------- | --------------- |
-|                                        | **url**               | **title, name, id** |
+|                                        | **url**               | **title/ name/ id** |
 | Modul Diagnose                         | modul-diagnose        | Diagnose        |
 | Modul Laborbefund                      | modul-labor           | Labor           |
 | Modul Prozedur                         | modul-prozedur        | Prozedur        |
@@ -25,7 +25,11 @@ Für bestehende Module sind folgende Bezeichnungen abgestimmt:
 | Modul Molekulargenetischer Befund      | modul-molgen          | MolGen          |
 | Modul Bioprobendaten                   | modul-biobank         | Biobank         |
 | Modul Strukturdaten                    | modul-struktur        | Struktur        |
-| Modul PROs, PROMs und abgeleitete Metriken | modul-pro         | PRO             | 
+| Modul Seltene Erkrankungen             | modul-seltene         | Seltene         |
+| Modul Patient-reported Outcomes        | modul-pros            | PROs            | 
+| Modul Molekulares Tumorboard           | modul-mtb             | MTB             |
+| Modul Lungenfunktion                   | *folgt*               | *folgt*         |
+| Modul Schlafmedizinischer Befund       | *folgt*               | *folgt*         |
 | Modul Dokument                         | modul-dokument        | Dokument        |
 
 Für zukünftig neu hinzukommende Module wird eine deutschsprachige Benennung im Singular bevorzugt. 
@@ -43,6 +47,8 @@ Für zukünftig neu hinzukommende Module wird eine deutschsprachige Benennung im
 * CPS: CapabilityStatement 
 * OD: OperationDefinition 
 * IG: ImplementationGuide 
+* QST: Questionnaire
+* OBSDEF: ObservationDefinition 
 * EXA: Example 
 
 ### Sprache
