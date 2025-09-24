@@ -62,6 +62,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | eingerichtet | [simplifier.net](https://simplifier.net/MII-Erweiterungsmodul-Kardiologie) | n/a |
 |  |  |  |  |
 | **Medizinisches Forschungsvorhaben** |  |  |  |
+| Ballotversion | [Infos zur Kommentierungsphse](https://www.medizininformatik-initiative.de/de/ankuendigung-zur-kommentierung-des-kerndatensatzmoduls-medizinisches-forschungsvorhaben-version) | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Medizinisches_Forschungsvorhaben/MIIIGModulStudie.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.studie/2026.0.0-ballot) |
 | Version 2025.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Medizinische_Forschungsvorhaben_V2025/ImplementationGuide-1.x-IGMIIKDSModulMedizinischeForschungsvorhaben.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.studie/1.0.0) |
 | Version 1.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.studie/2025.0.0) |
 |  |  |  |  |
