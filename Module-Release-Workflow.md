@@ -97,11 +97,48 @@ git push origin v2025.0.1
 4. Verify all dependencies are up to date
 
 #### 6.3 Publish Package
-1. In Simplifier, navigate to the **Releases** tab
-2. Next to the last released package, click the 'hamburger menu' icon (☰) and chose **Create a new version**
-3. Enter the version matches your release (e.g., `2025.0.1`) and release notes in the designated fields
-4. Click publish and wait for the process to finish
-5. Download the published package (.tgz file)
+1. Make sure your Simplifier project is configured to use the [Bake Pipeline](https://docs.fire.ly/projects/Simplifier/data_governance_and_quality_control/simplifierPackages.html#bake-pipeline) with the recommended **package.bake.yaml** file configuration:
+```yaml
+to-json:
+  - source: input
+  - category: Resource
+  - transform: json
+  - target: staging
+ 
+generate-snapshots:
+  - source: staging
+  - category: StructureDefinition
+  - action: snapshot
+  - target: staging
+ 
+move-conformance-resources:
+  - source: staging
+  - category: Conformance
+  - filter: status='active'
+  - move: /package/
+  - target: output
+ 
+move-examples:
+  - source: staging
+  - category: Instance
+  - move: /package/examples
+  - target: output
+ 
+manifest:
+  - files: package.json
+  - move: /package
+ 
+index-file:
+  - source: output
+  - files: /package/**/*.json
+  - action: create-package-index
+  - move: /package
+```
+2. In Simplifier, navigate to the **Releases** tab
+3. Next to the last released package, click the 'hamburger menu' icon (☰) and chose **Create a new version**
+4. Enter the version matches your release (e.g., `2025.0.1`) and release notes in the designated fields
+5. Click publish and wait for the process to finish
+6. Download the published package (.tgz file)
 
 ### 7. Finalize GitHub Release
 
