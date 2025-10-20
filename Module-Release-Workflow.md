@@ -1,0 +1,138 @@
+This guide describes the step-by-step process to create a new release of a MII CDS Module.
+
+## Prerequisites
+
+- Write access to the module's GitHub repository
+- Admin access to the module's Simplifier project
+- GitHub repository must be configured with [GitHub Reusable Validation Workflows](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/GitHub-Reusable-Validation-Workflows)
+
+## Release Process
+
+### 1. Create Release Branch
+
+Create a new branch for the release preparation:
+
+```bash
+git checkout main
+git pull origin main
+git checkout -b release/v2025.0.1
+```
+
+Replace `2025.0.1` with your target version number.
+
+### 2. Update Version Information
+
+Update the version number in all relevant files:
+
+#### 2.1 SUSHI Configuration
+- **File**: `sushi-config.yaml`
+- **Parameter**: `version`
+- **Example**: `version: 2025.0.1`
+
+#### 2.2 NPM Package Configuration
+- **File**: `package.json`
+- **Parameter**: `version`
+- **Example**: `"version": "2025.0.1"`
+
+#### 2.3 Quality Control Rules
+- **File**: `qc/custom.rules.yaml`
+- **Update**: Version checks and validation rules as needed
+
+#### 2.4 Implementation Guide Configuration
+- **File**: `implementation-guides/ImplementationGuide-2025/guide.yaml`
+- **Parameter**: `version`
+- **Example**: `version: 2025.0.1`
+
+#### 2.5 FHIR Resources
+Update version references in:
+- Conformance resources (`StructureDefinition.version`, `ValueSet.version`, etc.)
+- Example instances (`Resource.meta.profile`)
+- CapabilityStatement resources
+- Implementation Guide resource
+
+### 3. Update Release Notes
+
+#### 3.1 Implementation Guide Release Notes
+- **File**: Update the Release Notes page in the Implementation Guide using the IG Editor on Simplifier, or by editing the Markdown file in source control (whichever method you’re using).
+- **Content**: Add change notes for the new version
+
+### 4. Create Pull Request
+
+```bash
+git add .
+git commit -m "Prepare release v2025.0.1"
+git push origin release/v2025.0.1
+```
+
+1. Open a Pull Request from `release/v2025.0.1` to `main`
+2. Title: e.g. `Release v2025.0.1`
+3. Wait for all validation workflows to complete successfully:
+   - DOTNET_FHIR_VALIDATION
+   - JAVA_FHIR_VALIDATION
+
+### 5. Merge and Tag Release
+
+1. **Merge the PR** into `main` branch
+2. **Create and push the git tag**:
+
+```bash
+git checkout main
+git pull origin main
+git tag v2025.0.1
+git push origin v2025.0.1
+```
+
+3. **Monitor the release workflow**: The GitHub Actions workflow will automatically create a draft release
+
+### 6. Simplifier Package Publishing
+
+#### 6.1 Sync to Simplifier
+- Ensure the `main` branch is synced to Simplifier (or whichever branch is synced to Simplifier)
+- Verify all changes are reflected in the Simplifier project
+
+#### 6.2 Update Dependencies
+1. Navigate to your project in Simplifier
+2. Go to **Dependencies** tab
+3. Click **Restore**
+4. Verify all dependencies are up to date
+
+#### 6.3 Publish Package
+1. In Simplifier, navigate to the **Releases** tab
+2. Next to the last released package, click the 'hamburger menu' icon (☰) and chose **Create a new version**
+3. Enter the version matches your release (e.g., `2025.0.1`) and release notes in the designated fields
+4. Click publish and wait for the process to finish
+5. Download the published package (.tgz file)
+
+### 7. Finalize GitHub Release
+
+1. **Navigate to the draft release** created by the GitHub Actions workflow
+2. **Edit the release**:
+   - Verify the release title: `v2025.0.1`
+   - Update the description with detailed release notes
+   - Remove placeholder comments (marked with `<!-- DELETE START -->` and `<!-- DELETE END -->`)
+3. **Attach the package**:
+   - Upload the `.tgz` package file downloaded from Simplifier
+4. **Publish the release** (change from draft to published)
+
+### 8. Implementation Guide Export and Updates
+
+1. In Simplifier, navigate to the **Guides** tab
+2. Next to the implementation guide, click the 'hamburger menu' icon (☰) and chose **Export**
+3. Upload the implementation guide .zip file to the TMF SharePoint under the Core Dataset Modules section
+4. Notify TMF that a new version of the Implementation Guide is available
+
+## Post-Release Checklist
+
+- [ ] Verify the release is visible on GitHub
+- [ ] Announce the release to relevant stakeholders
+- [ ] Update the [CDS Modules Version overview list](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/%C3%9Cbersicht-%C3%BCber-Versionen-der-Kerndatensatz%E2%80%90Module)
+
+
+
+
+
+
+
+
+
+
