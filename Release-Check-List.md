@@ -1,4 +1,4 @@
-Die nachfolgenden Schritte sollten eingehalten werden um ein neues Release des Kerndatensatzmoduls 'Person' zu veröffentlichen:
+Die nachfolgenden Schritte sollten eingehalten werden um ein neues Release eines Kerndatensatzmoduls zu veröffentlichen:
 
 ## Release Branch erstellen
 
