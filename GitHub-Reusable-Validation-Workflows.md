@@ -35,7 +35,15 @@ The reusable validation workflows are stored and published in this repository: h
       - Pre-release: Automatically marked if version contains `-` (e.g., `-alpha.1`, `-rc.1`)
       - Description: Remove the standard template mentioning FHIR package download from Simplifier after adding the package.
       - Release Notes: Under `Changes` there will be auto-generated notes from commits since last release. Add your own change notes here.
-
+    - Manual steps required:
+      - Download the package from Simplifier
+      - Manually attach the package to the draft release
+      - Publish the draft release when ready
+  - Usage to create a relase: 
+    ```
+    git tag v2025.0.0
+    git push origin v2025.0.0
+    ```
 
 ## How to Use
 
