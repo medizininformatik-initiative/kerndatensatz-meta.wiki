@@ -22,6 +22,20 @@ The reusable validation workflows are stored and published in this repository: h
   - The Java FHIR validation workflow is configured to fail if errors occur.
   - Known errors can be tolerated and suppressed by using the validator advisor framework. By default the validator output will show message ids for warnings and errors. These messages can be suppressed by id or by id and path. The workflow requires the file `advisor.json` to be present in the repository. Additional information: https://confluence.hl7.org/spaces/FHIR/pages/281216179/Validator+Advisor+Framework 
 
+- **Release**:
+  - The release workflow automates the process of creating GitHub releases for CDS modules.
+  - Trigger:
+    - Automatically runs when a version tag is pushed (format: `v[major].[minor].[patch][optional-suffix]`)
+    - Examples: `v2025.0.0-alpha.1`, `v2025.0.0-rc.1`, `v2025.0.0`
+  - Process:
+    - Validation: first runs FHIR validation jobs (.NET and Java FHIR validation) to ensure quality
+    - Release creation: if validation passes, creates a GitHub release with:
+      - Name: Uses the version tag (e.g., "v2025.0.0")
+      - Status: Draft release (requires manual publishing)
+      - Pre-release: Automatically marked if version contains `-` (e.g., `-alpha.1`, `-rc.1`)
+      - Description: Remove the standard template mentioning FHIR package download from Simplifier after adding the package.
+      - Release Notes: Under `Changes` there will be auto-generated notes from commits since last release. Add your own change notes here.
+
 
 ## How to Use
 
@@ -54,6 +68,8 @@ name: CI (FHIR Validation)
 on:
   push:
     branches: [ master, main ]
+    tags:
+    - 'v[0-9]+.[0-9]+.[0-9]+*'
   pull_request:
     branches: [ master, main ]
   workflow_dispatch:
@@ -76,4 +92,40 @@ jobs:
       JAVA_VALIDATION_OPTIONS: ${{ vars.JAVA_VALIDATION_OPTIONS }}
       JAVA_VALIDATOR_VERSION: ${{ vars.JAVA_VALIDATOR_VERSION }}
     secrets: inherit
+
+  RELEASE:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [DOTNET_FHIR_VALIDATION, JAVA_FHIR_VALIDATION]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        
+      - name: Prepare version
+        id: prep-version
+        run: |
+          VERSION=${GITHUB_REF#refs/tags/}
+          echo "version=${VERSION}" >> $GITHUB_OUTPUT
+          
+      - name: Release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: "${{ steps.prep-version.outputs.version }}"
+          draft: true
+          prerelease: ${{ contains(steps.prep-version.outputs.version, '-') }}
+          generate_release_notes: true
+          body: |
+            ## MII IG <Modulname> Release ${{ steps.prep-version.outputs.version }}
+            
+            <!-- DELETE START -->
+            Download the FHIR package from Simplifier and manually attach it to this release.
+            <!-- DELETE END -->
+            
+            ### Changes
+
+            <!-- DELETE START -->
+            Add your own release notes here.
+            <!-- DELETE END -->
+
+            See the auto-generated release notes below.
 ```
