@@ -13,6 +13,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | in Überarbeitung | [simplifier.net](https://simplifier.net/mii-basismodul-person-2024) | [Package](https://simplifier.net/MII-Basismodul-Person-2024/~packages) |
 |  |  |  |  |
 | **Diagnose** |  |  |  |
+| Version 2025.0.1 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/2025.0.1) |
 | Version 2025.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Diagnose_V2025/MIIIGModulDiagnose.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/2025.0.0) |
 | Version 2024.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Diagnose_Version_2/MIIIGModulDiagnose.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/2024.0.0) |
 | Arbeitsversion | in Überarbeitung | [simplifier.net](https://simplifier.net/mii-basismodul-diagnose-2024) | [Package](https://simplifier.net/MII-Basismodul-Diagnose-2024/~packages) |
