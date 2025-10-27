@@ -82,8 +82,8 @@ Hinweis: Der FHIR-Standard ist CamelCase2, aber wegen besserer Menschenlesbarkei
 
 ### Element **url** 
 (kanonische URL der Ressource) 
-* Struktur: `https://www.medizininformatik-initiative.de/fhir/core/<technischer Modulname>/<Ressourcentyp>/<id der Ressource>` für Ressourcen der Basismodule und `https://www.medizininformatik-initiative.de/fhir/ext/<technischer Modulname>/<Ressourcentyp>/<id der Ressource>` für Ressourcen innerhalb der Erweiterungsmodule.
+* Struktur: `https://www.medizininformatik-initiative.de/fhir/<technischer Modulname>/<Ressourcentyp>/<id der Ressource>`
 * `<technischer Modulname>`: Technischer Name des Moduls laut obiger Tabelle 
 * `<id-…>`: wie oben spezifiziert 
-* Regeln für die canonical url sollen zunächst nur bei Neuerstellung angewendet werden 
-* Beispiel: `https://www.medizininformatik-initiative.de/fhir/ext/modul-mikrobio/ValueSet/mii-vs-mikrobio-mikrobiologische-erreger-snomedct` 
+* Regeln für die Canonical URL sollen zunächst nur bei Neuerstellung von Ressourcen angewendet werden. Etablierte URLs von veröffentlichten Artefakten sollen nachträglich nicht geändert werden.
+* Beispiel: `https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/ValueSet/mii-vs-mikrobio-mikrobiologische-erreger-snomedct` 
