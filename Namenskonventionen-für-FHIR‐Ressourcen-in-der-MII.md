@@ -28,7 +28,7 @@ Für bestehende Module sind folgende Bezeichnungen abgestimmt:
 | Modul Seltene Erkrankungen             | modul-seltene         | Seltene         |
 | Modul Patient-reported Outcomes        | modul-pros            | PROs            | 
 | Modul Molekulares Tumorboard           | modul-mtb             | MTB             |
-| Modul Lungenfunktion                   | *folgt*               | *folgt*         |
+| Modul Lungenfunktion                   | modul-lufu            | LuFu            |
 | Modul Schlafmedizinischer Befund       | *folgt*               | *folgt*         |
 | Modul Dokument                         | modul-dokument        | Dokument        |
 
