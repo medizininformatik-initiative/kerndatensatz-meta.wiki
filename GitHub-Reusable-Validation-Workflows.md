@@ -10,19 +10,19 @@ The reusable validation workflows are stored and published in this repository: h
 
 ### Workflows
 
-- **.NET FHIR Validation**:
+- **DOTNET_FHIR_VALIDATION**:
   - Uses Firely Terminal: https://github.com/FirelyTeam/firely-terminal-pipeline
   - Due to limitations in the current validation pipeline, the .NET validator is configured to **always pass validation successfully and return no errors**, even when issues are present. Users are strongly advised to check the logs for potential errors and warnings that may not be reflected in the validation result.
   - Incorporates the Simplifier Quality Control Engine, which can be utilized to check e.g. the MII naming conventions for resources. Quality control requires the following file to be present in the repository: `qc/custom.rules.yaml`. Documentation how to write rules can be found here: https://simplifier.net/docs/qualitycontrol/
   - SUSHI is enabled by default and will compile FSH files present in the repository. If the generated FHIR files are not committed before the workflow runs, the GitHub Actions Bot will automatically commit the files located in `fsh-generated/resources/`.
 
-- **Java FHIR Validation**: 
+- **JAVA_FHIR_VALIDATION**: 
   - Uses the HL7 Java FHIR validator: https://confluence.hl7.org/spaces/FHIR/pages/35718580/Using+the+FHIR+Validator
   - The validation engine uses the SU-TermServ terminology server to validate codes from terminologies such as SNOMED CT: https://www.ontoserver.mii-termserv.de/
   - The Java FHIR validation workflow is configured to fail if errors occur.
   - Known errors can be tolerated and suppressed by using the validator advisor framework. By default the validator output will show message ids for warnings and errors. These messages can be suppressed by id or by id and path. The workflow requires the file `advisor.json` to be present in the repository. Additional information: https://confluence.hl7.org/spaces/FHIR/pages/281216179/Validator+Advisor+Framework 
 
-- **Release**:
+- **RELEASE**:
   - The release workflow automates the process of creating GitHub releases for CDS modules.
   - Trigger:
     - Automatically runs when a version tag is pushed (format: `v[major].[minor].[patch][optional-suffix]`)
@@ -44,6 +44,18 @@ The reusable validation workflows are stored and published in this repository: h
     git tag v2025.0.0
     git push origin v2025.0.0
     ```
+
+- **NOTIFY_ZULIP**:
+  - The Zulip notification workflow automatically announces new releases to the MII Zulip chat [Kerndatensatz > Releases](https://mii.zulipchat.com/#narrow/channel/430086-MII-Kerndatensatz/topic/Releases) channel.
+  - Trigger:
+    - Automatically runs when a GitHub release is published (not when created as draft)
+    - Only triggers after manual publication of the release
+  - Process:
+    - Message posting: sends a formatted message to the MII-Kerndatensatz Zulip stream with:
+      - Stream: "MII-Kerndatensatz"
+      - Topic: "Releases"
+      - Content: Release tag, repository name, full release notes, and GitHub link
+      - Format: Uses Zulip markdown for proper formatting
 
 ## How to Use
 
