@@ -81,9 +81,12 @@ on:
   pull_request:
     branches: [ master, main ]
   workflow_dispatch:
+  release:
+    types: [published]
 
 jobs:
   DOTNET_FHIR_VALIDATION:
+    if: github.event_name != 'release'
     uses: medizininformatik-initiative/kerndatensatz-meta/.github/workflows/ci_dotnet_validation.yml@master
     with:
       ref: ${{ github.event.pull_request.head.ref }}
@@ -91,6 +94,7 @@ jobs:
     secrets: inherit
 
   JAVA_FHIR_VALIDATION:
+    if: github.event_name != 'release'
     uses: medizininformatik-initiative/kerndatensatz-meta/.github/workflows/ci_java_validation.yml@master
     with:
       ref: ${{ github.event.pull_request.head.ref }}
@@ -102,7 +106,7 @@ jobs:
     secrets: inherit
 
   RELEASE:
-    if: startsWith(github.ref, 'refs/tags/v')
+    if: startsWith(github.ref, 'refs/tags/v') && github.event_name != 'release'
     needs: [DOTNET_FHIR_VALIDATION, JAVA_FHIR_VALIDATION]
     runs-on: ubuntu-latest
     steps:
@@ -136,4 +140,25 @@ jobs:
             <!-- DELETE END -->
 
             See the auto-generated release notes below.
+
+  NOTIFY_ZULIP:
+    if: github.event_name == 'release' && github.event.action == 'published'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Post release to Zulip
+        uses: zulip/github-actions-zulip/send-message@v1
+        with:
+          api-key: ${{ secrets.ZULIP_API_KEY }}
+          email: "kds-github-bot@mii.zulipchat.com"
+          organization-url: "https://mii.zulipchat.com/"
+          to: "MII-Kerndatensatz"
+          type: "stream"
+          topic: "Releases"
+          content: |
+            **New Release:** `${{ github.event.release.tag_name }}`
+            **Repository:** `${{ github.repository }}`
+
+            ${{ github.event.release.body }}
+            
+            🔗 [View on GitHub](${{ github.event.release.html_url }})
 ```
