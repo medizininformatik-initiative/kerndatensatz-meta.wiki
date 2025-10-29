@@ -71,7 +71,7 @@ To use these workflows in another repository, create a workflow file (e.g., `.gi
 ### Example: Using the Reusable Workflows
 
 ```yaml
-name: CI (FHIR Validation)
+name: CI (FHIR Validation & Release)
 
 on:
   push:
