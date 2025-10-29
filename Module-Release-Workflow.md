@@ -82,7 +82,7 @@ git tag v2025.0.1
 git push origin v2025.0.1
 ```
 
-3. **Monitor the release workflow**: The GitHub Actions workflow will automatically create a draft release
+3. **Monitor the [RELEASE](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/GitHub-Reusable-Validation-Workflows#workflows) workflow**: The GitHub Actions workflow will automatically create a draft release.
 
 ### 6. Simplifier Package Publishing
 
@@ -150,6 +150,7 @@ index-file:
 3. **Attach the package**:
    - Upload the `.tgz` package file downloaded from Simplifier
 4. **Publish the release** (change from draft to published)
+5. **[NOTIFY_ZULIP](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/GitHub-Reusable-Validation-Workflows#workflows) job** from GitHub Actions workflow will automatically announce the release on the MII Zulip.
 
 ### 8. Implementation Guide Export and Updates
 
@@ -161,7 +162,7 @@ index-file:
 ## Post-Release Checklist
 
 - [ ] Verify the release is visible on GitHub
-- [ ] Announce the release to relevant stakeholders
+- [ ] Announce the release to other relevant stakeholders
 - [ ] Update the [CDS Modules Version overview list](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/%C3%9Cbersicht-%C3%BCber-Versionen-der-Kerndatensatz%E2%80%90Module)
 
 
