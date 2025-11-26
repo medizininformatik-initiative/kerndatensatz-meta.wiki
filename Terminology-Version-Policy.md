@@ -12,7 +12,7 @@ Note: All profiles, ValueSets, and bindings within a given CalVer release should
 ### Example
 
 This ValueSet follows the recommended FHIR pattern for binding to a specific SNOMED CT release:
-* `system` remains the generic SNOMED CT URI (http://snomed.info/sct), as required by FHIR.
+* `system` remains the generic SNOMED CT URI (`http://snomed.info/sct`), as required by FHIR.
 * `version` provides the exact SNOMED CT International Release used in the current MII CalVer (e.g., …/version/20240701).
 
 filter ensures the ValueSet is expanded within that fixed version, making expansions reproducible and preventing results from shifting when new SNOMED releases appear.
