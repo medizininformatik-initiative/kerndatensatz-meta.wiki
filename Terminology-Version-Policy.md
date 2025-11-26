@@ -7,7 +7,7 @@ MII Release (CalVer) | SNOMED CT Version (International) | Specific version stri
 v2025.* | 2024-07-01 | `http://snomed.info/sct/900000000000207008/version/20240701`
 v2026.* | 2025-07-01 | `http://snomed.info/sct/900000000000207008/version/20250701`
 
-Note: All profiles, ValueSets, and bindings within a given CalVer release should use the same SNOMED CT version listed above.
+Note: ValueSets within a given CalVer release should use the same SNOMED CT version listed above.
 
 ### Example
 
@@ -42,3 +42,17 @@ Here is a minimal example with non-essential elements removed:
 }
 ``` 
 
+### Additional Note on Instance-Level Coding
+
+The requirement to use a fixed SNOMED CT version applies only to ValueSets within a given CalVer release.
+At the moment, MII profiles do not enforce population of `Coding.version` for SNOMED CT in instance data.
+This means:
+* ValueSets → version required (for stable expansion)
+* Instances → version not required for SNOMED CT
+
+For comparison, MII profiles do currently enforce `Coding.version` for the following code systems:
+* ICD-10-GM
+* OPS
+* ATC
+
+Versioning constraints for SNOMED CT at the instance level may be introduced in future releases, but are not part of the current rules.
