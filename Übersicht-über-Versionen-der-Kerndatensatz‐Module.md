@@ -59,7 +59,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Version 2025.0.2 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Befunde_bildgebender_Verfahren_V2025/MIIIGModulBefundebildgebenderVerfahren.html) | [Package](https://simplifier.net/feeds/public/packages/de.medizininformatikinitiative.kerndatensatz.bildgebung/2025.0.2) |
 |  |  |  |  |
 | **Bioprobendaten** |  |  |  |
-| Version 2026.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Biobank_V2026/MII-IG-Modul-Biobank.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.biobank/2026.0.0)|
+| Version 2026.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Biobank_2026/MIIIGModulBiobank.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.biobank/2026.0.0)|
 | Version 2025.0.4 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Biobank_V2025/MII-IG-Modul-Biobank.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.biobank/2025.0.4)|
 | Version 1.0.8 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Biobank/IGMIIKDSModulBiobank.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.biobank/1.0.8) |
 | Arbeitsversion | in Überarbeitung | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulbiobank) |  |
