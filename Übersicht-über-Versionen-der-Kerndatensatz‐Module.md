@@ -93,7 +93,10 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Ballotversion | [Infos zur Kommentierungsphase](https://www.medizininformatik-initiative.de/de/ankuendigung-zur-kommentierung-des-kerndatensatzmoduls-molekulares-tumorboard-der-medizininformatik) | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulares_Tumorboard/MIIIGModulMolekularesTumorboard.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mtb/2025.0.0-ballot) |
 |  |  |  |  |
 | **Molekulargenetischer Befund** |  |  |  |
-| Ballotversion | [Infos zur Kommentierungsphase](https://www.medizininformatik-initiative.de/de/ankuendigung-zur-kommentierung-des-kerndatensatzmoduls-diagnostik-molekulargenetischer) | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulargenetischer_Befundbericht/MIIIGModulMolekulargenetischerBefundbericht.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/2026.0.0-ballot) |
+| Version 2026.0.3 | veröffentlicht | coming soon | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/2026.0.3) |
+| Version 2026.0.2 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/2026.0.2) |
+| Version 2026.0.1 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/2026.0.1) |
+| Version 2026.0.0 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/2026.0.0) |
 | Version 2025.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulargenetischer_Befundbericht_V2025/implementation-guides-ImplementationGuide-2025.x-DE-MIIIGModulMolGenDE-IGMIIKDSModulMolekulargenetischerBefundbericht.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/2025.0.0) |
 | Version 1.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Molekulargenetischer_Befundbericht/IGMIIKDSModulMolekulargenetischerBefundbericht.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/1.0.0) |
 |  |  |  |  |
