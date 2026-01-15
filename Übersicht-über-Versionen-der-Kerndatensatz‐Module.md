@@ -94,7 +94,8 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Ballotversion | [Infos zur Kommentierungsphase](https://www.medizininformatik-initiative.de/de/ankuendigung-zur-kommentierung-des-kerndatensatzmoduls-molekulares-tumorboard-der-medizininformatik) | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulares_Tumorboard/MIIIGModulMolekularesTumorboard.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mtb/2025.0.0-ballot) |
 |  |  |  |  |
 | **Molekulargenetischer Befund** |  |  |  |
-| Version 2026.0.3 | veröffentlicht | coming soon | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/2026.0.3) |
+| Version 2026.0.4 | veröffentlicht | coming soon | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/2026.0.4) |
+| Version 2026.0.3 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/2026.0.3) |
 | Version 2026.0.2 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/2026.0.2) |
 | Version 2026.0.1 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/2026.0.1) |
 | Version 2026.0.0 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/2026.0.0) |
@@ -102,7 +103,8 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Version 1.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Molekulargenetischer_Befundbericht/IGMIIKDSModulMolekulargenetischerBefundbericht.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molgen/1.0.0) |
 |  |  |  |  |
 | **Onkologie** |  |  |  |
-| Ballot-Version | [Infos zur Kommentierungsphase](https://www.medizininformatik-initiative.de/de/ankuendigung-zur-kommentierung-des-kerndatensatzmoduls-onkologie-version-202600-der-mii) | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Onkologie/MIIIGModulOnkologie.html) | [Package & Release Notes](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.onkologie/2026.0.0-ballot) |
+| Version 2026.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Onkologie/MIIIGModulOnkologie.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.onkologie/2026.0.0) |
+| Ballot-Version | [Infos zur Kommentierungsphase](https://www.medizininformatik-initiative.de/de/ankuendigung-zur-kommentierung-des-kerndatensatzmoduls-onkologie-version-202600-der-mii) |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.onkologie/2026.0.0-ballot) |
 | Version 2025.0.3 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Onkologie_V2025/MIIIGModulOnkologie.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.onkologie/2025.0.3) |
 | Arbeitsversion | in Überarbeitung | [simplifier.net](https://simplifier.net/MedizininformatikInitiative-ModulOnkologie/) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.onkologie/2024.0.0-ballot) |
 |  |  |  |  |
@@ -121,7 +123,8 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Ballot-Version| [Infos zur Kommentierungsphase](https://www.medizininformatik-initiative.de/de/ankuendigung-zur-kommentierung-des-kerndatensatzmoduls-pros-proms-und-abgeleitete-metriken-der) | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_PRO/MIIIGModulPRO.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.pros/2026.0.0-ballot) |
 |  |  |  |  |
 | **Seltene Erkrankungen** |  |  |  |
-| Ballot-Version| [Infos zur Kommentierungsphase](https://www.medizininformatik-initiative.de/de/ankuendigung-zur-kommentierung-des-kerndatensatzmoduls-seltene-erkrankungen-der-medizininformatik) | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Seltene_Erkrankungen/MIIIGModulSeltene.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.seltene/2026.0.0-ballot) |
+| Version 2026.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Seltene_Erkrankungen/MIIIGModulSeltene.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.seltene/2026.0.0) |
+| Ballot-Version| [Infos zur Kommentierungsphase](https://www.medizininformatik-initiative.de/de/ankuendigung-zur-kommentierung-des-kerndatensatzmoduls-seltene-erkrankungen-der-medizininformatik) |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.seltene/2026.0.0-ballot) |
 
 ## Erläuterung: Status der MII-Kerndatensatz-Module
 
