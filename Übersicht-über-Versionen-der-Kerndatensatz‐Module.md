@@ -96,7 +96,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Version 2024.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Mikrobiologie/IGMIIModulMikrobiologie.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2024.0.0) |
 |  |  |  |  |
 | **Molekulares Tumorboard** |  |  |  |
-| Version 2026.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulares_Tumorboard_2026/MIIIGModulMTB.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.molekulares-tumorboard/2026.0.0) |
+| Version 2026.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulares_Tumorboard_2026/MIIIGModulMTB.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mtb/2026.0.0) |
 | Ballotversion | [Infos zur Kommentierungsphase](https://www.medizininformatik-initiative.de/de/ankuendigung-zur-kommentierung-des-kerndatensatzmoduls-molekulares-tumorboard-der-medizininformatik) | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulares_Tumorboard/MIIIGModulMolekularesTumorboard.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mtb/2025.0.0-ballot) |
 |  |  |  |  |
 | **Molekulargenetischer Befund** |  |  |  |
