@@ -80,7 +80,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 |  |  |  |  |
 | **Intensivmedizin** |  |  |  |
 | Version 2026.0.1 | veröffentlicht  | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Intensivmedizin_2026_DE/MIIIGModulICU.html) / [EN](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Intensivmedizin_2026_EN/MIIIGModulICU.html)| [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.icu/2026.0.1) |
-| Version 2025.0.4 | veröffentlicht  | [DE](https://simplifier.net/guide/medizininformatik-initiative-modul-icu-implementationguide-de?version=current) / [EN](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Intensivmedizin_EN_V2025/MII-IG-Modul-ICU.html)| [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.icu/2025.0.4) |
+| Version 2025.0.4 | veröffentlicht  | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Intensivmedizin_DE_V2025/MII-IG-Modul-ICU.html) / [EN](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Intensivmedizin_EN_V2025/MII-IG-Modul-ICU.html)| [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.icu/2025.0.4) |
 | Version 1.0.0 | veraltet | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Intensivmedizin/IGMIIKDSModulICU.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.icu/1.0.0) |
 |  |  |  |  |
 | **Kardiologie** |  |  |  |
