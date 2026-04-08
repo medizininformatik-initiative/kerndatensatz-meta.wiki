@@ -76,7 +76,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | in Überarbeitung | [simplifier.net](https://simplifier.net/medizininformatikinitiative-modulbiobank) |  |
 |  |  |  |  |
 | **Dokument** |  |  |  |
-| Version 2026.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Dokument_2026/MIIIGModulDokument.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.dokument/2026.0.0) |
+| Version 2026.0.1 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Dokument_2026/MIIIGModulDokument.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.dokument/2026.0.1) |
 |  |  |  |  |
 | **Intensivmedizin** |  |  |  |
 | Version 2026.0.1 | veröffentlicht  | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Intensivmedizin_2026_DE/MIIIGModulICU.html) / [EN](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Intensivmedizin_2026_EN/MIIIGModulICU.html)| [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.icu/2026.0.1) |
