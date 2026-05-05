@@ -115,7 +115,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | in Überarbeitung | [simplifier.net](https://simplifier.net/MedizininformatikInitiative-ModulOnkologie/) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.onkologie/2024.0.0-ballot) |
 |  |  |  |  |
 | **Pathologiebefund** |  |  |  |
-| Version 2026.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Pathologie_Befund_2026_DE/MIIIGModulPathologieBefund.html)/[EN](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Pathologie_Befund_2026_EN/MIIIGModulePathologieBefund.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.patho/2026.0.1) |
+| Version 2026.0.2 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Pathologie_Befund_2026_DE/MIIIGModulPathologieBefund.html)/[EN](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Pathologie_Befund_2026_EN/MIIIGModulePathologieBefund.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.patho/2026.0.2) |
 | Version 2025.0.2 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Pathologie_Befund_V2025/MIIIGModulPathologieBefund.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.patho/2025.0.2) |
 | Version 1.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Pathologie_Befund/MII-IG-KDS-Modul-Pathologie-Befund-Index.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.patho/1.0.0) |
 |  |  |  |  |
