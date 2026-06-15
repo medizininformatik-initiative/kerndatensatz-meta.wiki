@@ -50,7 +50,8 @@ Für zukünftig neu hinzukommende Module wird eine deutschsprachige Benennung im
 * QST: Questionnaire
 * OBSDEF: ObservationDefinition 
 * MSR: Measure
-* EXA: Example 
+* EXA: Example (Instanz)
+* PAR: Parameters
 
 ### Sprache
 Die bevorzugte Sprache für die Beschreibung, den Titel, sowie den Namen einer Conformance-Ressource ist Deutsch. Als Alternative kann Englisch verwendet werden, falls dies von dem jeweiligen Kümmererteam bevorzugt wird. Falls Deutsch als Sprache zur Dokumentation einer Ressource verwendet wird, muss auf den Elementen “description”, “name” und “title” eine Translation-Extension (siehe http://hl7.org/fhir/extensions/StructureDefinition-translation.html) vorhanden sein. Der Inhalt der Extension ist im englischsprachigen Implementierungsleitfaden anzuzeigen. 
