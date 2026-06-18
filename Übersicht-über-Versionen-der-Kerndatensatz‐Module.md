@@ -92,7 +92,11 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Version 1.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.studie/2025.0.0) |
 |  |  |  |  |
 | **Mikrobiologie** |  |  |  |
-| Version 2027.0.0-alpha2 | veröffentlicht | [DE](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2027.0.0-alpha.2) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2027.0.0-alpha.2) |
+| Version 2027.0.0-alpha5 | veröffentlicht | [DE](https://simplifier.net/guide/mii-ig-modul-mikrobiologie-2027-de?version=2027.0.0-alpha.5) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2027.0.0-alpha.5) |
+| Version 2027.0.0-alpha4 | veröffentlicht | [DE](https://simplifier.net/guide/mii-ig-modul-mikrobiologie-2027-de?version=2027.0.0-alpha.4) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2027.0.0-alpha.4) |
+| Version 2027.0.0-alpha3 | veröffentlicht | [DE](https://simplifier.net/guide/mii-ig-modul-mikrobiologie-2027-de?version=2027.0.0-alpha.3) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2027.0.0-alpha.3) |
+| Version 2027.0.0-alpha2 | veröffentlicht | [DE](https://simplifier.net/guide/mii-ig-modul-mikrobiologie-2027-de?version=2027.0.0-alpha.2) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2027.0.0-alpha.2) |
+| Version 2027.0.0-alpha1 | veröffentlicht | [DE](https://simplifier.net/guide/mii-ig-modul-mikrobiologie-2027-de?version=2027.0.0-alpha.1) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2027.0.0-alpha.1) |
 | Version 2025.0.1 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Mikrobiologie_V2025/MIIIGModulMikrobiologie.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2025.0.1) |
 | Version 2024.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Mikrobiologie/IGMIIModulMikrobiologie.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2024.0.0) |
 |  |  |  |  |
