@@ -21,6 +21,7 @@ The reusable validation workflows are stored and published in this repository: h
   - The validation engine uses the SU-TermServ terminology server to validate codes from terminologies such as SNOMED CT: https://www.ontoserver.mii-termserv.de/
   - The Java FHIR validation workflow is configured to fail if errors occur.
   - Known errors can be tolerated and suppressed by using the validator advisor framework. By default the validator output will show message ids for warnings and errors. These messages can be suppressed by id or by id and path. The workflow requires the file `advisor.json` to be present in the repository. Additional information: https://confluence.hl7.org/spaces/FHIR/pages/281216179/Validator+Advisor+Framework 
+  - optional additional filtering out known issues: https://github.com/patrick-werner/validation-outcome-markdown-renderer
 
 - **RELEASE**:
   - The release workflow automates the process of creating GitHub releases for CDS modules.
@@ -115,6 +116,8 @@ jobs:
       JAVA_VALIDATION_ENABLED: true
       JAVA_VALIDATION_OPTIONS: ${{ vars.JAVA_VALIDATION_OPTIONS }}
       JAVA_VALIDATOR_VERSION: ${{ vars.JAVA_VALIDATOR_VERSION }}
+      VALIDATION_REPORT_FILTERS: |
+        filename | messageId | detailsWildcard | location
     secrets: inherit
 
   RELEASE:
