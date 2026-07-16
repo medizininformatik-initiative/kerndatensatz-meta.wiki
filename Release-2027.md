@@ -7,11 +7,11 @@ possible AI support via Claude Skills
 - https://github.com/forschungsgruppe-digital-health/mii-kds-sample-ig-inoffiziell
 
 - IG Umbau - DE First
-- Neue Struktur umbauen - auf 2Dimensionale Abbildung optimieren. 
+- Neue Struktur umbauen - auf 2Dimensionale Abbildung optimieren statt geschachteltem NavBar. 
 - putting Artifact site texts in description / compile explanatory text to extra markdown pages
 - Release
 
-How can we assist in Review?
+Wer braucht wofür Reviewunterstützun
 
 - Rechtzeitiges Review von QA Report - oft treten hier mehr Fehler auf als bei SUSHI.
 - Filter
