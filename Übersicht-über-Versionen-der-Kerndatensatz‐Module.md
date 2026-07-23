@@ -14,6 +14,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Version 2025.0.0 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.meta/2025.0.0) |
 |  |  |  |  |
 | **Person** |  |  |  |
+| Version 2026.0.1 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.1) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2026.0.1) |
 | Version 2026.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.0) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2026.0.0) |
 | Version 2025.0.1 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/2025.0.1) |
 | Version 2025.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Person_V2025/MIIIGModulPerson.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/2025.0.0) |
@@ -21,6 +22,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | in Überarbeitung | [github.com](https://github.com/medizininformatik-initiative/kerndatensatz-basis) |  |
 |  |  |  |  |
 | **Diagnose** |  |  |  |
+| Version 2026.0.1 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.1) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2026.0.1) |
 | Version 2026.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.0) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2026.0.0) |
 | Version 2025.0.1 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/2025.0.1) |
 | Version 2025.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Diagnose_V2025/MIIIGModulDiagnose.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.diagnose/2025.0.0) |
@@ -28,6 +30,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | in Überarbeitung | [github.com](https://github.com/medizininformatik-initiative/kerndatensatz-basis) |  |
 |  |  |  |  |
 | **Prozedur** |  |  |  |
+| Version 2026.0.1 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.1) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2026.0.1) |
 | Version 2026.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.0) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2026.0.0) |
 | Version 2025.0.1 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.prozedur/2025.0.1) |
 | Version 2025.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Prozedur_V2025/MIIIGModulProzedur.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.prozedur/2025.0.0) |
@@ -35,6 +38,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | in Überarbeitung | [github.com](https://github.com/medizininformatik-initiative/kerndatensatz-basis) |  |
 |  |  |  |  |
 | **Fall** |  |  |  |
+| Version 2026.0.1 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.1) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2026.0.1) |
 | Version 2026.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.0) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2026.0.0) |
 | Version 2025.0.1 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.fall/2025.0.1) |
 | Version 2025.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Fall_V2025/MIIIGModulFall.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.fall/2025.0.0) |
