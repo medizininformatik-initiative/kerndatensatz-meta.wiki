@@ -1,4 +1,6 @@
-## SNOMED CT Version Policy for MII Core Data Set Releases
+## Terminology Version Policy for MII Core Data Set Releases
+
+### SNOMED CT
 
 To ensure stable and reproducible ValueSet expansions, each MII Core Data Set release (CalVer) is bound to a specific SNOMED CT International Release.
 
@@ -9,6 +11,12 @@ v2026.* | 2025-07-01 | `http://snomed.info/sct/900000000000207008/version/202507
 v2027.* | 2026-07-01 | `http://snomed.info/sct/900000000000207008/version/20260701`
 
 Note: ValueSets within a given CalVer release should use the same SNOMED CT version listed above.
+
+### LOINC
+
+MII Release (CalVer) | LOINC Version | Specific version string
+-- | -- | --
+v2027.* | 2.82 | `2.82`
 
 ### Example
 
