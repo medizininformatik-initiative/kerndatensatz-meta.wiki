@@ -6,6 +6,7 @@ MII Release (CalVer) | SNOMED CT Version (International) | Specific version stri
 -- | -- | --
 v2025.* | 2024-07-01 | `http://snomed.info/sct/900000000000207008/version/20240701`
 v2026.* | 2025-07-01 | `http://snomed.info/sct/900000000000207008/version/20250701`
+v2027.* | 2026-07-01 | `http://snomed.info/sct/900000000000207008/version/20260701`
 
 Note: ValueSets within a given CalVer release should use the same SNOMED CT version listed above.
 
