@@ -7,7 +7,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | **BASISMODULE** |  |  |  |
 |  |  |  |  |
 | **Meta** |  |  |  |
-| Version 2027.0.0-ballot | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0-ballot) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.meta/2027.0.0-ballot.rc3) |
+| Version 2027.0.0-ballot | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0-ballot) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.meta/2027.0.0-ballot) |
 | Version 2026.0.0 | veröffentlicht | [DE](https://simplifier.net/guide/mii-ig-modul-meta-2025) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.meta/2026.0.0) |
 | Version 2025.0.3 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.meta/2025.0.3) |
 | Version 2025.0.2 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.meta/2025.0.2) |
