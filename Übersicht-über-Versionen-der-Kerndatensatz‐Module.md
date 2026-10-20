@@ -58,6 +58,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | in Ballotierung | [simplifier.net](https://simplifier.net/mii-basismodul-labor-2025) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/2025.0.0-alpha1) |
 |  |  |  |  |
 | **Modul Medikation** |  |  |  |
+| Version 2027.0.0-ballot | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2027.0.0-ballot) |
 | Version 2026.0.1 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Medikation_2026/MIIIGModulMedikation.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2026.0.1) |
 | Version 2026.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Medikation_2026/MIIIGModulMedikation.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2026.0.0) |
 | Version 2025.0.1 | veröffentlicht |   | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.medikation/2025.0.1) |
