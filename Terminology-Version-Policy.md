@@ -16,7 +16,7 @@ Note: ValueSets within a given CalVer release should use the same SNOMED CT vers
 
 MII Release (CalVer) | LOINC Version | Specific version string
 -- | -- | --
-v2027.* | 2.82 | `2.82`
+v2027.* | 2.83 | `2.83`
 
 ### Example
 
