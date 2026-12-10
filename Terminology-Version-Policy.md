@@ -10,7 +10,7 @@ v2025.* | International | 2024-07-01 | `http://snomed.info/sct/90000000000020700
 v2026.* | International | 2025-07-01 | `http://snomed.info/sct/900000000000207008/version/20250701`
 v2027.* | German Edition 2026-11-15 | 2026-10-01 | `http://snomed.info/sct/11000274103/version/20261115`
 
-Note: ValueSets within a given CalVer release should use the same SNOMED CT version listed above. The German Edition is available on the MII terminology server (`ontoserver.mii-termserv.de`), not on tx.fhir.org.
+Note: ValueSets within a given CalVer release should use the same SNOMED CT version listed above. The German Edition is available on the MII terminology server (`ontoserver.mii-termserv.de`); tx.fhir.org resolves it through its terminology server registry to the HL7 Germany terminology server (`tx.fhir.de`).
 
 ### LOINC
 
