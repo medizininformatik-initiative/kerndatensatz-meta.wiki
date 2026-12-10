@@ -2,15 +2,15 @@
 
 ### SNOMED CT
 
-To ensure stable and reproducible ValueSet expansions, each MII Core Data Set release (CalVer) is bound to a specific SNOMED CT International Release.
+To ensure stable and reproducible ValueSet expansions, each MII Core Data Set release (CalVer) is bound to a specific SNOMED CT release. Up to v2026 this is the International Edition; from v2027 it is the German Edition (Germany National Extension, module `11000274103`). The German Edition contains the International content of the release it is based on plus the German descriptions.
 
-MII Release (CalVer) | SNOMED CT Version (International) | Specific version string
--- | -- | --
-v2025.* | 2024-07-01 | `http://snomed.info/sct/900000000000207008/version/20240701`
-v2026.* | 2025-07-01 | `http://snomed.info/sct/900000000000207008/version/20250701`
-v2027.* | 2026-07-01 | `http://snomed.info/sct/900000000000207008/version/20260701`
+MII Release (CalVer) | SNOMED CT Edition | Based on International Release | Specific version string
+-- | -- | -- | --
+v2025.* | International | 2024-07-01 | `http://snomed.info/sct/900000000000207008/version/20240701`
+v2026.* | International | 2025-07-01 | `http://snomed.info/sct/900000000000207008/version/20250701`
+v2027.* | German Edition 2026-11-15 | 2026-10-01 | `http://snomed.info/sct/11000274103/version/20261115`
 
-Note: ValueSets within a given CalVer release should use the same SNOMED CT version listed above.
+Note: ValueSets within a given CalVer release should use the same SNOMED CT version listed above. The German Edition is available on the MII terminology server (`ontoserver.mii-termserv.de`), not on tx.fhir.org.
 
 ### LOINC
 
@@ -22,7 +22,7 @@ v2027.* | 2.83 | `2.83`
 
 This ValueSet follows the recommended FHIR pattern for binding to a specific SNOMED CT release:
 * `system` remains the generic SNOMED CT URI (`http://snomed.info/sct`), as required by FHIR.
-* `version` provides the exact SNOMED CT International Release used in the current MII CalVer (e.g., …/version/20240701).
+* `version` provides the exact SNOMED CT Release used in the current MII CalVer (e.g., …/version/20240701).
 
 filter ensures the ValueSet is expanded within that fixed version, making expansions reproducible and preventing results from shifting when new SNOMED releases appear.
 
@@ -37,7 +37,7 @@ Here is a minimal example with non-essential elements removed:
     "include": [
       {
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20240701",
+        "version": "http://snomed.info/sct/11000274103/version/20261115",
         "filter": [
           {
             "property": "concept",
