@@ -34,7 +34,7 @@ Replace `2025.0.1` with your target version number.
 
 Update the version number in all relevant files:
 
-> Modules built with the IG Publisher have no `package.json` (2.2) and no `guide.yaml` (2.4); these two steps apply only to modules that still have the Simplifier project structure.
+> As long as packages are published through Simplifier, the version in `package.json` (2.2) must be updated as well, also for modules built with the IG Publisher. It may have to be set by hand before the upload. `guide.yaml` (2.4) applies only where the module still has a Simplifier guide.
 
 #### 2.1 SUSHI Configuration
 - **File**: `sushi-config.yaml`
