@@ -1,6 +1,14 @@
 This guide describes the step-by-step process to create a new release of a MII CDS Module.
 
 > **Transition phase (release 2027).** During the transition, the packages of the modules are published centrally by Thomas Debertshäuser. After the 2027 release, each module releases on its own through the release workflow.
+>
+> For speed, the procedure in the transition is:
+> - The package is **built with the IG Publisher**.
+> - It is then uploaded to Simplifier with the **Simplifier CLI**, not through the website.
+> - Packages are **no longer released through the Simplifier package release page** (step 6 below).
+> - After the manual upload the packages remain available on Simplifier as before.
+>
+> Exceptions in release 2027: the **Base** module and **Soziodemographische Daten** release directly into the IG registry.
 
 ## Prerequisites
 
@@ -87,6 +95,8 @@ git push origin v2025.0.1
 3. **Monitor the [RELEASE](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/GitHub-Reusable-Validation-Workflows#workflows) workflow**: The GitHub Actions workflow will automatically create a draft release.
 
 ### 6. Simplifier Package Publishing
+
+> **Not used for release 2027.** Packages are built with the IG Publisher and uploaded with the Simplifier CLI; see the note at the top of this page. The steps below describe the earlier procedure.
 
 #### 6.1 Sync to Simplifier
 - Ensure the `main` branch is synced to Simplifier (or whichever branch is synced to Simplifier)
