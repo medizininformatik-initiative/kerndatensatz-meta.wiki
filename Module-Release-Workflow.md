@@ -1,5 +1,7 @@
 This guide describes the step-by-step process to create a new release of a MII CDS Module.
 
+> **Transition phase (release 2027).** During the transition, the packages of the modules are published centrally by Thomas Debertshäuser. After the 2027 release, each module releases on its own through the release workflow.
+
 ## Prerequisites
 
 - Write access to the module's GitHub repository
