@@ -34,6 +34,8 @@ Replace `2025.0.1` with your target version number.
 
 Update the version number in all relevant files:
 
+> Modules built with the IG Publisher have no `package.json` (2.2) and no `guide.yaml` (2.4); these two steps apply only to modules that still have the Simplifier project structure.
+
 #### 2.1 SUSHI Configuration
 - **File**: `sushi-config.yaml`
 - **Parameter**: `version`
@@ -160,7 +162,8 @@ index-file:
    - Update the description with detailed release notes
    - Remove placeholder comments (marked with `<!-- DELETE START -->` and `<!-- DELETE END -->`)
 3. **Attach the package**:
-   - Upload the `.tgz` package file downloaded from Simplifier
+   - Attach the package the IG Publisher built for this release (`output/package.tgz` of the release build), not a download from Simplifier.
+   - Modules that use the module template's `module-release.yml` get the package attached to the draft release automatically; check that it is there.
 4. **Publish the release** (change from draft to published)
 5. **[NOTIFY_ZULIP](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/GitHub-Reusable-Validation-Workflows#workflows) job** from GitHub Actions workflow will automatically announce the release on the MII Zulip.
 
