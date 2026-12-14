@@ -2,11 +2,15 @@
 
 ## Overview
 
-This repository provides reusable GitHub Actions workflows for FHIR validation using .NET and the Java-based FHIR validator tool. These workflows can be integrated into other repositories to validate FHIR conformance resources and example instances with terminology server support.
+The MII provides reusable GitHub Actions workflows for FHIR validation using .NET and the Java-based FHIR validator tool. These workflows can be integrated into other repositories to validate FHIR conformance resources and example instances with terminology server support.
+
+> **Moved (November 2026).** The reusable validation workflows now live in the module template, [`mii-kds-module-template`](https://github.com/medizininformatik-initiative/mii-kds-module-template), and are released there. Their inputs and secrets are unchanged. The copies in `kerndatensatz-meta` are no longer developed; they stay until no module calls them. Background: [ADR 0005](https://github.com/medizininformatik-initiative/mii-kds-module-template/blob/main/docs/adr/0005-reusable-validation-hosted-here.md).
 
 ## Available Reusable Workflows
 
-The reusable validation workflows are stored and published in this repository: https://github.com/medizininformatik-initiative/kerndatensatz-meta/tree/master/.github/workflows
+The reusable validation workflows are stored and released in the module template: https://github.com/medizininformatik-initiative/mii-kds-module-template/tree/main/.github/workflows (`ci_dotnet_validation.yml`, `ci_java_validation.yml`).
+
+A module calls them pinned to the **commit SHA of a template release**, with the version as a trailing comment, never to a branch such as `@master`. Dependabot raises the pin when the template releases. All workflows the template offers to a module (build, validation, release, publication), their switches and the required secrets are described in the template's [`docs/workflows.md`](https://github.com/medizininformatik-initiative/mii-kds-module-template/blob/main/docs/workflows.md).
 
 ### Workflows
 
@@ -83,6 +87,8 @@ To use these workflows in another repository, create a workflow file (e.g., `.gi
 
 ### Example: Using the Reusable Workflows
 
+The example pins template release v0.15.0; use the commit SHA of the current release. A module created from the template already carries these calls in `.github/workflows/validation.yml`.
+
 ```yaml
 name: CI (FHIR Validation & Release)
 
@@ -100,7 +106,7 @@ on:
 jobs:
   DOTNET_FHIR_VALIDATION:
     if: github.event_name != 'release'
-    uses: medizininformatik-initiative/kerndatensatz-meta/.github/workflows/ci_dotnet_validation.yml@master
+    uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_dotnet_validation.yml@0fe43b730ff59ab6fea9c87ffb708f5c64a2dfa0 # v0.15.0
     with:
       ref: ${{ github.event.pull_request.head.ref || github.ref }}
       SUSHI_VERSION: ${{ vars.SUSHI_VERSION }}
@@ -108,7 +114,7 @@ jobs:
 
   JAVA_FHIR_VALIDATION:
     if: github.event_name != 'release'
-    uses: medizininformatik-initiative/kerndatensatz-meta/.github/workflows/ci_java_validation.yml@master
+    uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_java_validation.yml@0fe43b730ff59ab6fea9c87ffb708f5c64a2dfa0 # v0.15.0
     with:
       ref: ${{ github.event.pull_request.head.ref || github.ref }}
       PATH_TO_CONFORMANCE_RESOURCES: fsh-generated/resources
