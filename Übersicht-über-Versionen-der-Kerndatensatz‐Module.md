@@ -56,6 +56,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | in Überarbeitung | [github.com](https://github.com/medizininformatik-initiative/kerndatensatz-basis) |  |
 |  |  |  |  |
 | **Laborbefund** |  |  |  |
+| Version 2027.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0/) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/2027.0.0) |
 | Version 2026.0.1 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/2026.0.1) |
 | Version 2026.0.0 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Laborbefund_2026/MIIIGModulLaborbefund.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/2026.0.0) |
 | Version 2025.0.2 | veröffentlicht | [DE](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Laborbefund_V2025/MIIIGModulLaborbefund.html) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/2025.0.2) |
