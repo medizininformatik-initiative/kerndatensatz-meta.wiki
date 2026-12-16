@@ -7,7 +7,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | **BASISMODULE** |  |  |  |
 |  |  |  |  |
 | **Meta** |  |  |  |
-| Version 2027.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/) | [Package](https://registry.fhir.org/package/de.medizininformatikinitiative.kerndatensatz.meta|2027.0.0) |
+| Version 2027.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/) | [Package](https://registry.fhir.org/package/de.medizininformatikinitiative.kerndatensatz.meta\|2027.0.0) |
 | Version 2027.0.0-ballot | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0-ballot) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.meta/2027.0.0-ballot) |
 | Version 2026.0.0 | veröffentlicht | [DE](https://simplifier.net/guide/mii-ig-modul-meta-2025) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.meta/2026.0.0) |
 | Version 2025.0.3 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.meta/2025.0.3) |
@@ -16,7 +16,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Version 2025.0.0 | veröffentlicht |  | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.meta/2025.0.0) |
 |  |  |  |  |
 | **Person** |  |  |  |
-| Version 2027.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/) | [Package](https://registry.fhir.org/package/de.medizininformatikinitiative.kerndatensatz.basis|2027.0.0) |
+| Version 2027.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/) | [Package](https://registry.fhir.org/package/de.medizininformatikinitiative.kerndatensatz.basis\|2027.0.0) |
 | Version 2027.0.0-ballot | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2027.0.0-ballot) |
 | Version 2026.0.1 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.1) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2026.0.1) |
 | Version 2026.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.0) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2026.0.0) |
@@ -26,7 +26,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | in Überarbeitung | [github.com](https://github.com/medizininformatik-initiative/kerndatensatz-basis) |  |
 |  |  |  |  |
 | **Diagnose** |  |  |  |
-| Version 2027.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/) | [Package](https://registry.fhir.org/package/de.medizininformatikinitiative.kerndatensatz.basis|2027.0.0) |
+| Version 2027.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/) | [Package](https://registry.fhir.org/package/de.medizininformatikinitiative.kerndatensatz.basis\|2027.0.0) |
 | Version 2027.0.0-ballot | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2027.0.0-ballot) |
 | Version 2026.0.1 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.1) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2026.0.1) |
 | Version 2026.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.0) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2026.0.0) |
@@ -36,7 +36,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | in Überarbeitung | [github.com](https://github.com/medizininformatik-initiative/kerndatensatz-basis) |  |
 |  |  |  |  |
 | **Prozedur** |  |  |  |
-| Version 2027.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/) | [Package](https://registry.fhir.org/package/de.medizininformatikinitiative.kerndatensatz.basis|2027.0.0) |
+| Version 2027.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/) | [Package](https://registry.fhir.org/package/de.medizininformatikinitiative.kerndatensatz.basis\|2027.0.0) |
 | Version 2027.0.0-ballot | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2027.0.0-ballot) |
 | Version 2026.0.1 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.1) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2026.0.1) |
 | Version 2026.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.0) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2026.0.0) |
@@ -46,7 +46,7 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | Arbeitsversion | in Überarbeitung | [github.com](https://github.com/medizininformatik-initiative/kerndatensatz-basis) |  |
 |  |  |  |  |
 | **Fall** |  |  |  |
-| Version 2027.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/) | [Package](https://registry.fhir.org/package/de.medizininformatikinitiative.kerndatensatz.basis|2027.0.0) |
+| Version 2027.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/) | [Package](https://registry.fhir.org/package/de.medizininformatikinitiative.kerndatensatz.basis\|2027.0.0) |
 | Version 2027.0.0-ballot | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2027.0.0-ballot) |
 | Version 2026.0.1 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.1) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2026.0.1) |
 | Version 2026.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.0) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.base/2026.0.0) |
