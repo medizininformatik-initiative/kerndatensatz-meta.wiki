@@ -107,6 +107,11 @@ Die nachfolgende Übersicht über die verfügbaren Versionen der Module des MII-
 | **Kardiologie** |  |  |  |
 | Arbeitsversion | eingerichtet | [simplifier.net](https://simplifier.net/MII-Erweiterungsmodul-Kardiologie) | n/a |
 |  |  |  |  |
+| **Lungenfunktion** |  |  |  |
+| Version 2027.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-lungenfunktion/2027.0.0/) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.lungenfunktion/2027.0.0) |
+| Version 2027.0.0-ballot.1 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-lungenfunktion/2027.0.0-ballot.1/) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.lungenfunktion/2027.0.0-ballot.1) |
+| Version 2027.0.0-ballot | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatz-lungenfunktion/2027.0.0-ballot/) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.lungenfunktion/2027.0.0-ballot) |
+|  |  |  |  |
 | **Medizinisches Forschungsvorhaben** |  |  |  |
 | Version 2027.0.0 | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.studie/2027.0.0) |
 | Version 2027.0.0-ballot | veröffentlicht | [DE/EN](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0-ballot) | [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.studie/2027.0.0-ballot) |
